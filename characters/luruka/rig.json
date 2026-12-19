@@ -1,0 +1,2938 @@
+{
+  "schema": 2,
+  "modelName": "璐璐卡",
+  "version": "3.0.0",
+  "headPivot": [
+    297,
+    409
+  ],
+  "neckPivot": [
+    297,
+    444
+  ],
+  "eyeLCenter": [
+    346.5,
+    329
+  ],
+  "eyeRCenter": [
+    247.5,
+    329
+  ],
+  "mouthCenter": [
+    297.5,
+    385.5
+  ],
+  "bust": false,
+  "faceTurn": {
+    "chinHeight": 1.02
+  },
+  "head9Axis": {
+    "version": 1,
+    "parallaxScale": 0.42,
+    "groups": {
+      "face": {
+        "bounds": {
+          "x": 186,
+          "y": 164,
+          "w": 220,
+          "h": 264
+        },
+        "left": {
+          "dx": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            -2.4000000000000004,
+            -2.4000000000000004,
+            0,
+            0,
+            -3,
+            -3,
+            0,
+            0,
+            -0.54,
+            -0.54,
+            0
+          ],
+          "dy": [
+            0.705,
+            0.235,
+            -0.235,
+            -0.705,
+            0.705,
+            0.235,
+            -0.235,
+            -0.705,
+            0.705,
+            0.235,
+            -0.235,
+            -0.705,
+            0.705,
+            0.235,
+            -0.235,
+            -0.705
+          ]
+        },
+        "right": {
+          "dx": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            2.4000000000000004,
+            2.4000000000000004,
+            0,
+            0,
+            3,
+            3,
+            0,
+            0,
+            0.54,
+            0.54,
+            0
+          ],
+          "dy": [
+            -0.705,
+            -0.235,
+            0.235,
+            0.705,
+            -0.705,
+            -0.235,
+            0.235,
+            0.705,
+            -0.705,
+            -0.235,
+            0.235,
+            0.705,
+            -0.705,
+            -0.235,
+            0.235,
+            0.705
+          ]
+        },
+        "up": {
+          "dx": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "dy": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            -1.92,
+            -1.92,
+            0,
+            0,
+            -2.4,
+            -2.4,
+            0,
+            0,
+            -0.432,
+            -0.432,
+            0
+          ]
+        },
+        "down": {
+          "dx": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "dy": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1.92,
+            1.92,
+            0,
+            0,
+            2.4,
+            2.4,
+            0,
+            0,
+            0.432,
+            0.432,
+            0
+          ]
+        },
+        "upLeft": {
+          "dx": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            -2.08,
+            -2.08,
+            0,
+            0,
+            -2.6,
+            -2.6,
+            0,
+            0,
+            -0.46799999999999997,
+            -0.46799999999999997,
+            0
+          ],
+          "dy": [
+            0.705,
+            0.235,
+            -0.235,
+            -0.705,
+            0.705,
+            -1.685,
+            -2.155,
+            -0.705,
+            0.705,
+            -2.165,
+            -2.635,
+            -0.705,
+            0.705,
+            -0.197,
+            -0.667,
+            -0.705
+          ]
+        },
+        "upRight": {
+          "dx": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            2.08,
+            2.08,
+            0,
+            0,
+            2.6,
+            2.6,
+            0,
+            0,
+            0.46799999999999997,
+            0.46799999999999997,
+            0
+          ],
+          "dy": [
+            -0.705,
+            -0.235,
+            0.235,
+            0.705,
+            -0.705,
+            -2.155,
+            -1.685,
+            0.705,
+            -0.705,
+            -2.635,
+            -2.165,
+            0.705,
+            -0.705,
+            -0.667,
+            -0.197,
+            0.705
+          ]
+        },
+        "downLeft": {
+          "dx": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            -2.72,
+            -2.72,
+            0,
+            0,
+            -3.4,
+            -3.4,
+            0,
+            0,
+            -0.612,
+            -0.612,
+            0
+          ],
+          "dy": [
+            0.705,
+            0.235,
+            -0.235,
+            -0.705,
+            0.705,
+            2.155,
+            1.685,
+            -0.705,
+            0.705,
+            2.635,
+            2.165,
+            -0.705,
+            0.705,
+            0.667,
+            0.197,
+            -0.705
+          ]
+        },
+        "downRight": {
+          "dx": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            2.72,
+            2.72,
+            0,
+            0,
+            3.4,
+            3.4,
+            0,
+            0,
+            0.612,
+            0.612,
+            0
+          ],
+          "dy": [
+            -0.705,
+            -0.235,
+            0.235,
+            0.705,
+            -0.705,
+            1.685,
+            2.155,
+            0.705,
+            -0.705,
+            2.165,
+            2.635,
+            0.705,
+            -0.705,
+            0.197,
+            0.667,
+            0.705
+          ]
+        }
+      }
+    },
+    "parts": {}
+  },
+  "canvasWidth": 594,
+  "canvasHeight": 792,
+  "parts": [
+    {
+      "id": "cat_ear_R",
+      "name": "cat_ear_R",
+      "nameZh": "右耳 · 外廓",
+      "group": "head",
+      "zIndex": 0,
+      "pivot": [
+        190,
+        166
+      ],
+      "meshCols": 18,
+      "meshRows": 21,
+      "src": "parts/cat_ear_R.png",
+      "bounds": {
+        "x": 116,
+        "y": 61.5,
+        "w": 128.5,
+        "h": 164.5
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "cat_ear_L",
+      "name": "cat_ear_L",
+      "nameZh": "左耳 · 外廓",
+      "group": "head",
+      "zIndex": 1,
+      "pivot": [
+        404,
+        166
+      ],
+      "meshCols": 18,
+      "meshRows": 21,
+      "src": "parts/cat_ear_L.png",
+      "bounds": {
+        "x": 349.5,
+        "y": 61.5,
+        "w": 128.5,
+        "h": 164.5
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "cat_ear_R_inner",
+      "name": "cat_ear_R_inner",
+      "nameZh": "右耳 · 内耳底",
+      "group": "head",
+      "zIndex": 2,
+      "pivot": [
+        190,
+        166
+      ],
+      "meshCols": 18,
+      "meshRows": 21,
+      "src": "parts/cat_ear_R_inner.png",
+      "bounds": {
+        "x": 121.5,
+        "y": 71.5,
+        "w": 81.5,
+        "h": 145
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "cat_ear_L_inner",
+      "name": "cat_ear_L_inner",
+      "nameZh": "左耳 · 内耳底",
+      "group": "head",
+      "zIndex": 3,
+      "pivot": [
+        404,
+        166
+      ],
+      "meshCols": 18,
+      "meshRows": 21,
+      "src": "parts/cat_ear_L_inner.png",
+      "bounds": {
+        "x": 391,
+        "y": 71.5,
+        "w": 81.5,
+        "h": 145
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "cat_ear_R_light",
+      "name": "cat_ear_R_light",
+      "nameZh": "右耳 · 耳尖高光",
+      "group": "head",
+      "zIndex": 4,
+      "pivot": [
+        190,
+        166
+      ],
+      "meshCols": 18,
+      "meshRows": 21,
+      "src": "parts/cat_ear_R_light.png",
+      "bounds": {
+        "x": 118,
+        "y": 63,
+        "w": 87.5,
+        "h": 67
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "cat_ear_L_light",
+      "name": "cat_ear_L_light",
+      "nameZh": "左耳 · 耳尖高光",
+      "group": "head",
+      "zIndex": 5,
+      "pivot": [
+        404,
+        166
+      ],
+      "meshCols": 18,
+      "meshRows": 21,
+      "src": "parts/cat_ear_L_light.png",
+      "bounds": {
+        "x": 388.5,
+        "y": 63,
+        "w": 87.5,
+        "h": 67
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "cat_ear_R_root",
+      "name": "cat_ear_R_root",
+      "nameZh": "右耳 · 耳根投影",
+      "group": "head",
+      "zIndex": 6,
+      "pivot": [
+        190,
+        166
+      ],
+      "meshCols": 18,
+      "meshRows": 21,
+      "src": "parts/cat_ear_R_root.png",
+      "bounds": {
+        "x": 134,
+        "y": 138,
+        "w": 102,
+        "h": 87.5
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "cat_ear_L_root",
+      "name": "cat_ear_L_root",
+      "nameZh": "左耳 · 耳根投影",
+      "group": "head",
+      "zIndex": 7,
+      "pivot": [
+        404,
+        166
+      ],
+      "meshCols": 18,
+      "meshRows": 21,
+      "src": "parts/cat_ear_L_root.png",
+      "bounds": {
+        "x": 357.5,
+        "y": 137,
+        "w": 104,
+        "h": 88.5
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "cat_ear_R_fluff",
+      "name": "cat_ear_R_fluff",
+      "nameZh": "右耳 · 绒毛底",
+      "group": "head",
+      "zIndex": 8,
+      "pivot": [
+        190,
+        166
+      ],
+      "meshCols": 18,
+      "meshRows": 21,
+      "src": "parts/cat_ear_R_fluff.png",
+      "bounds": {
+        "x": 131.5,
+        "y": 128.5,
+        "w": 78,
+        "h": 92.5
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "cat_ear_L_fluff",
+      "name": "cat_ear_L_fluff",
+      "nameZh": "左耳 · 绒毛底",
+      "group": "head",
+      "zIndex": 9,
+      "pivot": [
+        404,
+        166
+      ],
+      "meshCols": 18,
+      "meshRows": 21,
+      "src": "parts/cat_ear_L_fluff.png",
+      "bounds": {
+        "x": 384.5,
+        "y": 128.5,
+        "w": 78,
+        "h": 92.5
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "cat_ear_R_tuft",
+      "name": "cat_ear_R_tuft",
+      "nameZh": "右耳 · 绒尖亮面",
+      "group": "head",
+      "zIndex": 10,
+      "pivot": [
+        190,
+        166
+      ],
+      "meshCols": 18,
+      "meshRows": 21,
+      "src": "parts/cat_ear_R_tuft.png",
+      "bounds": {
+        "x": 135,
+        "y": 134,
+        "w": 62,
+        "h": 43.5
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "cat_ear_L_tuft",
+      "name": "cat_ear_L_tuft",
+      "nameZh": "左耳 · 绒尖亮面",
+      "group": "head",
+      "zIndex": 11,
+      "pivot": [
+        404,
+        166
+      ],
+      "meshCols": 18,
+      "meshRows": 21,
+      "src": "parts/cat_ear_L_tuft.png",
+      "bounds": {
+        "x": 397,
+        "y": 134,
+        "w": 62,
+        "h": 43.5
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "back_hair",
+      "name": "back_hair",
+      "nameZh": "后发 · 内层暗部",
+      "group": "hair",
+      "zIndex": 12,
+      "pivot": [
+        297.5,
+        190
+      ],
+      "meshCols": 20,
+      "meshRows": 22,
+      "src": "parts/back_hair.png",
+      "bounds": {
+        "x": 152,
+        "y": 116.5,
+        "w": 289.5,
+        "h": 320.5
+      },
+      "visible": true,
+      "opacity": 1,
+      "physicsScale": 0.47
+    },
+    {
+      "id": "tail",
+      "name": "tail",
+      "nameZh": "蓬尾 · 腰侧",
+      "group": "accessory",
+      "zIndex": 13,
+      "pivot": [
+        353,
+        665
+      ],
+      "meshCols": 16,
+      "meshRows": 26,
+      "src": "parts/tail.png",
+      "bounds": {
+        "x": 338,
+        "y": 431,
+        "w": 246,
+        "h": 275
+      },
+      "visible": true,
+      "opacity": 1,
+      "physicsScale": 0.44
+    },
+    {
+      "id": "arm_R",
+      "name": "arm_R",
+      "nameZh": "右振袖",
+      "group": "body",
+      "zIndex": 14,
+      "pivot": [
+        195.5,
+        494.5
+      ],
+      "meshCols": 12,
+      "meshRows": 25,
+      "src": "parts/arm_R.png",
+      "bounds": {
+        "x": 78.5,
+        "y": 471,
+        "w": 132,
+        "h": 242.5
+      },
+      "visible": true,
+      "opacity": 1,
+      "physicsScale": 0.48
+    },
+    {
+      "id": "arm_L",
+      "name": "arm_L",
+      "nameZh": "左振袖",
+      "group": "body",
+      "zIndex": 15,
+      "pivot": [
+        397.5,
+        494.5
+      ],
+      "meshCols": 12,
+      "meshRows": 25,
+      "src": "parts/arm_L.png",
+      "bounds": {
+        "x": 380,
+        "y": 471.5,
+        "w": 130,
+        "h": 242
+      },
+      "visible": true,
+      "opacity": 1,
+      "physicsScale": 0.48
+    },
+    {
+      "id": "body_lining",
+      "name": "body_lining",
+      "nameZh": "和服 · 腰背与肩底",
+      "group": "body",
+      "zIndex": 16,
+      "pivot": [
+        297,
+        580
+      ],
+      "meshCols": 26,
+      "meshRows": 30,
+      "src": "parts/body_lining.png",
+      "bounds": {
+        "x": 171.5,
+        "y": 439.5,
+        "w": 243.5,
+        "h": 248.5
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "body_throat",
+      "name": "body_throat",
+      "nameZh": "颈部 · 领口衔接",
+      "group": "body",
+      "zIndex": 17,
+      "pivot": [
+        297,
+        442
+      ],
+      "meshCols": 10,
+      "meshRows": 10,
+      "src": "parts/body_throat.png",
+      "bounds": {
+        "x": 256,
+        "y": 413.5,
+        "w": 78.5,
+        "h": 85
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "body_inner",
+      "name": "body_inner",
+      "nameZh": "颈部与襦领底",
+      "group": "body",
+      "zIndex": 18,
+      "pivot": [
+        297,
+        441.5
+      ],
+      "meshCols": 16,
+      "meshRows": 36,
+      "src": "parts/body_inner.png",
+      "bounds": {
+        "x": 266.5,
+        "y": 375.5,
+        "w": 61.5,
+        "h": 107
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "neck_shadow",
+      "name": "neck_shadow",
+      "nameZh": "下颌投影",
+      "group": "body",
+      "zIndex": 19,
+      "pivot": [
+        297,
+        421.5
+      ],
+      "meshCols": 9,
+      "meshRows": 7,
+      "src": "parts/neck_shadow.png",
+      "bounds": {
+        "x": 263.5,
+        "y": 391,
+        "w": 68.5,
+        "h": 56.5
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "body_inner"
+    },
+    {
+      "id": "body_robe",
+      "name": "body_robe",
+      "nameZh": "和服衣身",
+      "group": "body",
+      "zIndex": 20,
+      "pivot": [
+        295.5,
+        626
+      ],
+      "meshCols": 18,
+      "meshRows": 26,
+      "src": "parts/body_robe.png",
+      "bounds": {
+        "x": 168,
+        "y": 432,
+        "w": 246.5,
+        "h": 206
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "body_lapel",
+      "name": "body_lapel",
+      "nameZh": "交领 · 黑金内衬",
+      "group": "body",
+      "zIndex": 21,
+      "pivot": [
+        296,
+        486
+      ],
+      "meshCols": 15,
+      "meshRows": 10,
+      "src": "parts/body_lapel.png",
+      "bounds": {
+        "x": 232.5,
+        "y": 432.5,
+        "w": 124,
+        "h": 79.5
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "body_border",
+      "name": "body_border",
+      "nameZh": "右襟 · 金边",
+      "group": "body",
+      "zIndex": 22,
+      "pivot": [
+        297,
+        500
+      ],
+      "meshCols": 14,
+      "meshRows": 22,
+      "src": "parts/body_border.png",
+      "bounds": {
+        "x": 227.5,
+        "y": 460,
+        "w": 117.5,
+        "h": 179
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "body_obi",
+      "name": "body_obi",
+      "nameZh": "腰封 · 靛蓝",
+      "group": "body",
+      "zIndex": 23,
+      "pivot": [
+        295.5,
+        670
+      ],
+      "meshCols": 24,
+      "meshRows": 8,
+      "src": "parts/body_obi.png",
+      "bounds": {
+        "x": 192.5,
+        "y": 647.5,
+        "w": 203,
+        "h": 66
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "body_sash_R",
+      "name": "body_sash_R",
+      "nameZh": "金带 · 后缘",
+      "group": "body",
+      "zIndex": 24,
+      "pivot": [
+        293.5,
+        649
+      ],
+      "meshCols": 13,
+      "meshRows": 6,
+      "src": "parts/body_sash_R.png",
+      "bounds": {
+        "x": 192,
+        "y": 633,
+        "w": 106,
+        "h": 32
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "body_sash_L",
+      "name": "body_sash_L",
+      "nameZh": "金带 · 前缘",
+      "group": "body",
+      "zIndex": 25,
+      "pivot": [
+        293.5,
+        649
+      ],
+      "meshCols": 17,
+      "meshRows": 6,
+      "src": "parts/body_sash_L.png",
+      "bounds": {
+        "x": 258.5,
+        "y": 635,
+        "w": 137.5,
+        "h": 32
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "twintail_R",
+      "name": "twintail_R",
+      "nameZh": "右辫 · 辫根",
+      "group": "hair",
+      "zIndex": 26,
+      "pivot": [
+        214,
+        402
+      ],
+      "meshCols": 12,
+      "meshRows": 15,
+      "src": "parts/twintail_R.png",
+      "bounds": {
+        "x": 178,
+        "y": 373.5,
+        "w": 90,
+        "h": 70
+      },
+      "visible": true,
+      "opacity": 1,
+      "physicsScale": 0.45
+    },
+    {
+      "id": "twintail_R_fold",
+      "name": "twintail_R_fold",
+      "nameZh": "右辫 · 肩前编结",
+      "group": "hair",
+      "zIndex": 27,
+      "pivot": [
+        214,
+        402
+      ],
+      "meshCols": 12,
+      "meshRows": 15,
+      "src": "parts/twintail_R_fold.png",
+      "bounds": {
+        "x": 187,
+        "y": 427.5,
+        "w": 72,
+        "h": 47
+      },
+      "visible": true,
+      "opacity": 1,
+      "physicsScale": 0.45
+    },
+    {
+      "id": "twintail_R_upper",
+      "name": "twintail_R_upper",
+      "nameZh": "右辫 · 上束",
+      "group": "hair",
+      "zIndex": 28,
+      "pivot": [
+        214,
+        402
+      ],
+      "meshCols": 12,
+      "meshRows": 15,
+      "src": "parts/twintail_R_upper.png",
+      "bounds": {
+        "x": 187,
+        "y": 465.5,
+        "w": 56,
+        "h": 49.5
+      },
+      "visible": true,
+      "opacity": 1,
+      "physicsScale": 0.45
+    },
+    {
+      "id": "twintail_R_cuff",
+      "name": "twintail_R_cuff",
+      "nameZh": "右辫 · 黑金束扣",
+      "group": "hair",
+      "zIndex": 29,
+      "pivot": [
+        214,
+        402
+      ],
+      "meshCols": 12,
+      "meshRows": 15,
+      "src": "parts/twintail_R_cuff.png",
+      "bounds": {
+        "x": 189.5,
+        "y": 499,
+        "w": 44,
+        "h": 61
+      },
+      "visible": true,
+      "opacity": 1,
+      "physicsScale": 0.45
+    },
+    {
+      "id": "twintail_R_mid",
+      "name": "twintail_R_mid",
+      "nameZh": "右辫 · 中束",
+      "group": "hair",
+      "zIndex": 30,
+      "pivot": [
+        214,
+        402
+      ],
+      "meshCols": 12,
+      "meshRows": 15,
+      "src": "parts/twintail_R_mid.png",
+      "bounds": {
+        "x": 183.5,
+        "y": 549,
+        "w": 42,
+        "h": 61.5
+      },
+      "visible": true,
+      "opacity": 1,
+      "physicsScale": 0.45
+    },
+    {
+      "id": "twintail_R_low",
+      "name": "twintail_R_low",
+      "nameZh": "右辫 · 下束",
+      "group": "hair",
+      "zIndex": 31,
+      "pivot": [
+        214,
+        402
+      ],
+      "meshCols": 12,
+      "meshRows": 15,
+      "src": "parts/twintail_R_low.png",
+      "bounds": {
+        "x": 177,
+        "y": 596.5,
+        "w": 42.5,
+        "h": 73.5
+      },
+      "visible": true,
+      "opacity": 1,
+      "physicsScale": 0.45
+    },
+    {
+      "id": "twintail_R_tip",
+      "name": "twintail_R_tip",
+      "nameZh": "右辫 · 发梢",
+      "group": "hair",
+      "zIndex": 32,
+      "pivot": [
+        214,
+        402
+      ],
+      "meshCols": 12,
+      "meshRows": 15,
+      "src": "parts/twintail_R_tip.png",
+      "bounds": {
+        "x": 179.5,
+        "y": 648.5,
+        "w": 36,
+        "h": 69.5
+      },
+      "visible": true,
+      "opacity": 1,
+      "physicsScale": 0.45
+    },
+    {
+      "id": "twintail_L",
+      "name": "twintail_L",
+      "nameZh": "左辫 · 辫根",
+      "group": "hair",
+      "zIndex": 33,
+      "pivot": [
+        380,
+        402
+      ],
+      "meshCols": 12,
+      "meshRows": 15,
+      "src": "parts/twintail_L.png",
+      "bounds": {
+        "x": 327.5,
+        "y": 373.5,
+        "w": 90.5,
+        "h": 70
+      },
+      "visible": true,
+      "opacity": 1,
+      "physicsScale": 0.45
+    },
+    {
+      "id": "twintail_L_fold",
+      "name": "twintail_L_fold",
+      "nameZh": "左辫 · 肩前编结",
+      "group": "hair",
+      "zIndex": 34,
+      "pivot": [
+        380,
+        402
+      ],
+      "meshCols": 12,
+      "meshRows": 15,
+      "src": "parts/twintail_L_fold.png",
+      "bounds": {
+        "x": 338.5,
+        "y": 427.5,
+        "w": 66,
+        "h": 47
+      },
+      "visible": true,
+      "opacity": 1,
+      "physicsScale": 0.45
+    },
+    {
+      "id": "twintail_L_upper",
+      "name": "twintail_L_upper",
+      "nameZh": "左辫 · 上束",
+      "group": "hair",
+      "zIndex": 35,
+      "pivot": [
+        380,
+        402
+      ],
+      "meshCols": 12,
+      "meshRows": 15,
+      "src": "parts/twintail_L_upper.png",
+      "bounds": {
+        "x": 345.5,
+        "y": 465.5,
+        "w": 54,
+        "h": 49.5
+      },
+      "visible": true,
+      "opacity": 1,
+      "physicsScale": 0.45
+    },
+    {
+      "id": "twintail_L_cuff",
+      "name": "twintail_L_cuff",
+      "nameZh": "左辫 · 黑金束扣",
+      "group": "hair",
+      "zIndex": 36,
+      "pivot": [
+        380,
+        402
+      ],
+      "meshCols": 12,
+      "meshRows": 15,
+      "src": "parts/twintail_L_cuff.png",
+      "bounds": {
+        "x": 353.5,
+        "y": 499,
+        "w": 42.5,
+        "h": 61
+      },
+      "visible": true,
+      "opacity": 1,
+      "physicsScale": 0.45
+    },
+    {
+      "id": "twintail_L_mid",
+      "name": "twintail_L_mid",
+      "nameZh": "左辫 · 中束",
+      "group": "hair",
+      "zIndex": 37,
+      "pivot": [
+        380,
+        402
+      ],
+      "meshCols": 12,
+      "meshRows": 15,
+      "src": "parts/twintail_L_mid.png",
+      "bounds": {
+        "x": 361,
+        "y": 549,
+        "w": 41.5,
+        "h": 61.5
+      },
+      "visible": true,
+      "opacity": 1,
+      "physicsScale": 0.45
+    },
+    {
+      "id": "twintail_L_low",
+      "name": "twintail_L_low",
+      "nameZh": "左辫 · 下束",
+      "group": "hair",
+      "zIndex": 38,
+      "pivot": [
+        380,
+        402
+      ],
+      "meshCols": 12,
+      "meshRows": 15,
+      "src": "parts/twintail_L_low.png",
+      "bounds": {
+        "x": 365,
+        "y": 596.5,
+        "w": 42,
+        "h": 73.5
+      },
+      "visible": true,
+      "opacity": 1,
+      "physicsScale": 0.45
+    },
+    {
+      "id": "twintail_L_tip",
+      "name": "twintail_L_tip",
+      "nameZh": "左辫 · 发梢",
+      "group": "hair",
+      "zIndex": 39,
+      "pivot": [
+        380,
+        402
+      ],
+      "meshCols": 12,
+      "meshRows": 15,
+      "src": "parts/twintail_L_tip.png",
+      "bounds": {
+        "x": 364.5,
+        "y": 648.5,
+        "w": 41.5,
+        "h": 69
+      },
+      "visible": true,
+      "opacity": 1,
+      "physicsScale": 0.45
+    },
+    {
+      "id": "face_base",
+      "name": "face_base",
+      "nameZh": "脸底 · 额头至下颌",
+      "group": "head",
+      "zIndex": 40,
+      "pivot": [
+        297,
+        329
+      ],
+      "meshCols": 30,
+      "meshRows": 30,
+      "src": "parts/face_base.png",
+      "bounds": {
+        "x": 190.5,
+        "y": 164.5,
+        "w": 216.5,
+        "h": 262.5
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "nose",
+      "name": "nose",
+      "nameZh": "鼻尖 · 柔光",
+      "group": "face",
+      "zIndex": 41,
+      "pivot": [
+        297,
+        351
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "parts/nose.png",
+      "bounds": {
+        "x": 288.5,
+        "y": 342,
+        "w": 16.5,
+        "h": 18.5
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "face_extra_R",
+      "name": "face_extra_R",
+      "nameZh": "右颊 · 排线",
+      "group": "face",
+      "zIndex": 42,
+      "pivot": [
+        243,
+        360.5
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "parts/face_extra_R.png",
+      "bounds": {
+        "x": 220.5,
+        "y": 350.5,
+        "w": 45,
+        "h": 21
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "face_base"
+    },
+    {
+      "id": "face_extra_L",
+      "name": "face_extra_L",
+      "nameZh": "左颊 · 排线",
+      "group": "face",
+      "zIndex": 43,
+      "pivot": [
+        351.5,
+        360.5
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "parts/face_extra_L.png",
+      "bounds": {
+        "x": 329,
+        "y": 350.5,
+        "w": 45,
+        "h": 21
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "face_base"
+    },
+    {
+      "id": "blush_R",
+      "name": "blush_R",
+      "nameZh": "右颊 · 羞红",
+      "group": "face",
+      "zIndex": 44,
+      "pivot": [
+        243,
+        362.5
+      ],
+      "meshCols": 11,
+      "meshRows": 6,
+      "src": "parts/blush_R.png",
+      "bounds": {
+        "x": 200,
+        "y": 339,
+        "w": 86,
+        "h": 47
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "face_base"
+    },
+    {
+      "id": "blush_L",
+      "name": "blush_L",
+      "nameZh": "左颊 · 羞红",
+      "group": "face",
+      "zIndex": 45,
+      "pivot": [
+        351.5,
+        362.5
+      ],
+      "meshCols": 11,
+      "meshRows": 6,
+      "src": "parts/blush_L.png",
+      "bounds": {
+        "x": 308.5,
+        "y": 339,
+        "w": 86,
+        "h": 47
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "face_base"
+    },
+    {
+      "id": "eye_R_sclera",
+      "name": "eye_R_sclera",
+      "nameZh": "右眼白",
+      "group": "face",
+      "zIndex": 46,
+      "pivot": [
+        247.5,
+        329
+      ],
+      "meshCols": 15,
+      "meshRows": 9,
+      "src": "parts/eye_R_sclera.png",
+      "bounds": {
+        "x": 215,
+        "y": 310,
+        "w": 56.5,
+        "h": 37.5
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_sclera",
+      "name": "eye_L_sclera",
+      "nameZh": "左眼白",
+      "group": "face",
+      "zIndex": 47,
+      "pivot": [
+        346.5,
+        329
+      ],
+      "meshCols": 15,
+      "meshRows": 9,
+      "src": "parts/eye_L_sclera.png",
+      "bounds": {
+        "x": 322.5,
+        "y": 310,
+        "w": 56.5,
+        "h": 37.5
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_iris",
+      "name": "eye_R_iris",
+      "nameZh": "右虹膜 · 完整圆盘",
+      "group": "face",
+      "zIndex": 48,
+      "pivot": [
+        247.5,
+        329
+      ],
+      "meshCols": 15,
+      "meshRows": 9,
+      "src": "parts/eye_R_iris.png",
+      "bounds": {
+        "x": 228,
+        "y": 307.5,
+        "w": 39,
+        "h": 43
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_R_sclera"
+    },
+    {
+      "id": "eye_L_iris",
+      "name": "eye_L_iris",
+      "nameZh": "左虹膜 · 完整圆盘",
+      "group": "face",
+      "zIndex": 49,
+      "pivot": [
+        346.5,
+        329
+      ],
+      "meshCols": 15,
+      "meshRows": 9,
+      "src": "parts/eye_L_iris.png",
+      "bounds": {
+        "x": 327,
+        "y": 307.5,
+        "w": 39,
+        "h": 43
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_L_sclera"
+    },
+    {
+      "id": "eye_R_pupil",
+      "name": "eye_R_pupil",
+      "nameZh": "右瞳心",
+      "group": "face",
+      "zIndex": 50,
+      "pivot": [
+        247.5,
+        329
+      ],
+      "meshCols": 15,
+      "meshRows": 9,
+      "src": "parts/eye_R_pupil.png",
+      "bounds": {
+        "x": 241.5,
+        "y": 322,
+        "w": 12,
+        "h": 13
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_R_sclera"
+    },
+    {
+      "id": "eye_L_pupil",
+      "name": "eye_L_pupil",
+      "nameZh": "左瞳心",
+      "group": "face",
+      "zIndex": 51,
+      "pivot": [
+        346.5,
+        329
+      ],
+      "meshCols": 15,
+      "meshRows": 9,
+      "src": "parts/eye_L_pupil.png",
+      "bounds": {
+        "x": 340.5,
+        "y": 322,
+        "w": 12,
+        "h": 13
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_L_sclera"
+    },
+    {
+      "id": "eye_R_highlight_main",
+      "name": "eye_R_highlight_main",
+      "nameZh": "右主高光",
+      "group": "face",
+      "zIndex": 52,
+      "pivot": [
+        247.5,
+        329
+      ],
+      "meshCols": 15,
+      "meshRows": 9,
+      "src": "parts/eye_R_highlight_main.png",
+      "bounds": {
+        "x": 242.5,
+        "y": 312.5,
+        "w": 10,
+        "h": 13
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_R_sclera"
+    },
+    {
+      "id": "eye_L_highlight_main",
+      "name": "eye_L_highlight_main",
+      "nameZh": "左主高光",
+      "group": "face",
+      "zIndex": 53,
+      "pivot": [
+        346.5,
+        329
+      ],
+      "meshCols": 15,
+      "meshRows": 9,
+      "src": "parts/eye_L_highlight_main.png",
+      "bounds": {
+        "x": 341.5,
+        "y": 312.5,
+        "w": 10,
+        "h": 13
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_L_sclera"
+    },
+    {
+      "id": "eye_R_highlight_sub",
+      "name": "eye_R_highlight_sub",
+      "nameZh": "右侧高光",
+      "group": "face",
+      "zIndex": 54,
+      "pivot": [
+        247.5,
+        329
+      ],
+      "meshCols": 15,
+      "meshRows": 9,
+      "src": "parts/eye_R_highlight_sub.png",
+      "bounds": {
+        "x": 227.5,
+        "y": 330,
+        "w": 38,
+        "h": 8
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_R_sclera"
+    },
+    {
+      "id": "eye_L_highlight_sub",
+      "name": "eye_L_highlight_sub",
+      "nameZh": "左侧高光",
+      "group": "face",
+      "zIndex": 55,
+      "pivot": [
+        346.5,
+        329
+      ],
+      "meshCols": 15,
+      "meshRows": 9,
+      "src": "parts/eye_L_highlight_sub.png",
+      "bounds": {
+        "x": 326.5,
+        "y": 330,
+        "w": 38,
+        "h": 8
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_L_sclera"
+    },
+    {
+      "id": "eye_R_starry",
+      "name": "eye_R_starry",
+      "nameZh": "右星芒",
+      "group": "face",
+      "zIndex": 56,
+      "pivot": [
+        247.5,
+        329
+      ],
+      "meshCols": 15,
+      "meshRows": 9,
+      "src": "parts/eye_R_starry.png",
+      "bounds": {
+        "x": 225.5,
+        "y": 307,
+        "w": 40.5,
+        "h": 43.5
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_R_sclera"
+    },
+    {
+      "id": "eye_L_starry",
+      "name": "eye_L_starry",
+      "nameZh": "左星芒",
+      "group": "face",
+      "zIndex": 57,
+      "pivot": [
+        346.5,
+        329
+      ],
+      "meshCols": 15,
+      "meshRows": 9,
+      "src": "parts/eye_L_starry.png",
+      "bounds": {
+        "x": 328,
+        "y": 307,
+        "w": 40.5,
+        "h": 43.5
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_L_sclera"
+    },
+    {
+      "id": "eye_R_lashes_lower",
+      "name": "eye_R_lashes_lower",
+      "nameZh": "右下睫线",
+      "group": "face",
+      "zIndex": 58,
+      "pivot": [
+        247.5,
+        329
+      ],
+      "meshCols": 15,
+      "meshRows": 9,
+      "src": "parts/eye_R_lashes_lower.png",
+      "bounds": {
+        "x": 217.5,
+        "y": 332,
+        "w": 54,
+        "h": 16
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_lashes_lower",
+      "name": "eye_L_lashes_lower",
+      "nameZh": "左下睫线",
+      "group": "face",
+      "zIndex": 59,
+      "pivot": [
+        346.5,
+        329
+      ],
+      "meshCols": 15,
+      "meshRows": 9,
+      "src": "parts/eye_L_lashes_lower.png",
+      "bounds": {
+        "x": 322.5,
+        "y": 332,
+        "w": 54,
+        "h": 16
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_lashes_upper",
+      "name": "eye_R_lashes_upper",
+      "nameZh": "右眼线与上睫",
+      "group": "face",
+      "zIndex": 60,
+      "pivot": [
+        247.5,
+        329
+      ],
+      "meshCols": 28,
+      "meshRows": 14,
+      "src": "parts/eye_R_lashes_upper.png",
+      "bounds": {
+        "x": 204,
+        "y": 305.5,
+        "w": 69,
+        "h": 39
+      },
+      "visible": true,
+      "opacity": 1,
+      "overBangs": false
+    },
+    {
+      "id": "eye_L_lashes_upper",
+      "name": "eye_L_lashes_upper",
+      "nameZh": "左眼线与上睫",
+      "group": "face",
+      "zIndex": 61,
+      "pivot": [
+        346.5,
+        329
+      ],
+      "meshCols": 28,
+      "meshRows": 14,
+      "src": "parts/eye_L_lashes_upper.png",
+      "bounds": {
+        "x": 321,
+        "y": 305.5,
+        "w": 69,
+        "h": 39
+      },
+      "visible": true,
+      "opacity": 1,
+      "overBangs": false
+    },
+    {
+      "id": "eye_R_crease",
+      "name": "eye_R_crease",
+      "nameZh": "右眼褶",
+      "group": "face",
+      "zIndex": 62,
+      "pivot": [
+        247.5,
+        329
+      ],
+      "meshCols": 15,
+      "meshRows": 9,
+      "src": "parts/eye_R_crease.png",
+      "bounds": {
+        "x": 227,
+        "y": 300.5,
+        "w": 38,
+        "h": 10.5
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_crease",
+      "name": "eye_L_crease",
+      "nameZh": "左眼褶",
+      "group": "face",
+      "zIndex": 63,
+      "pivot": [
+        346.5,
+        329
+      ],
+      "meshCols": 15,
+      "meshRows": 9,
+      "src": "parts/eye_L_crease.png",
+      "bounds": {
+        "x": 329,
+        "y": 300.5,
+        "w": 37.5,
+        "h": 10
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_closed",
+      "name": "eye_R_closed",
+      "nameZh": "右闭合眼线",
+      "group": "face",
+      "zIndex": 64,
+      "pivot": [
+        247.5,
+        329
+      ],
+      "meshCols": 15,
+      "meshRows": 9,
+      "src": "parts/eye_R_closed.png",
+      "bounds": {
+        "x": 207.5,
+        "y": 326.5,
+        "w": 63,
+        "h": 15
+      },
+      "visible": true,
+      "opacity": 1,
+      "overBangs": false
+    },
+    {
+      "id": "eye_L_closed",
+      "name": "eye_L_closed",
+      "nameZh": "左闭合眼线",
+      "group": "face",
+      "zIndex": 65,
+      "pivot": [
+        346.5,
+        329
+      ],
+      "meshCols": 15,
+      "meshRows": 9,
+      "src": "parts/eye_L_closed.png",
+      "bounds": {
+        "x": 323.5,
+        "y": 326.5,
+        "w": 63,
+        "h": 15
+      },
+      "visible": true,
+      "opacity": 1,
+      "overBangs": false
+    },
+    {
+      "id": "mouth_cavity",
+      "name": "mouth_cavity",
+      "nameZh": "口腔",
+      "group": "face",
+      "zIndex": 66,
+      "pivot": [
+        297.5,
+        385.5
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "parts/mouth_cavity.png",
+      "bounds": {
+        "x": 282,
+        "y": 380,
+        "w": 31,
+        "h": 16.5
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_tongue",
+      "name": "mouth_tongue",
+      "nameZh": "舌尖",
+      "group": "face",
+      "zIndex": 67,
+      "pivot": [
+        297.5,
+        385.5
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "parts/mouth_tongue.png",
+      "bounds": {
+        "x": 285,
+        "y": 387.5,
+        "w": 25,
+        "h": 14
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "mouth_cavity"
+    },
+    {
+      "id": "mouth_teeth",
+      "name": "mouth_teeth",
+      "nameZh": "上齿",
+      "group": "face",
+      "zIndex": 68,
+      "pivot": [
+        297.5,
+        385.5
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "parts/mouth_teeth.png",
+      "bounds": {
+        "x": 282,
+        "y": 379,
+        "w": 31.5,
+        "h": 9.5
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "mouth_cavity"
+    },
+    {
+      "id": "mouth_lip_open",
+      "name": "mouth_lip_open",
+      "nameZh": "开口唇线",
+      "group": "face",
+      "zIndex": 69,
+      "pivot": [
+        297.5,
+        385.5
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "parts/mouth_lip_open.png",
+      "bounds": {
+        "x": 281.5,
+        "y": 379.5,
+        "w": 32,
+        "h": 17
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_pout",
+      "name": "mouth_pout",
+      "nameZh": "嘟嘴",
+      "group": "face",
+      "zIndex": 70,
+      "pivot": [
+        297.5,
+        385.5
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "parts/mouth_pout.png",
+      "bounds": {
+        "x": 291,
+        "y": 381,
+        "w": 13,
+        "h": 10
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_closed",
+      "name": "mouth_closed",
+      "nameZh": "闭口微笑",
+      "group": "face",
+      "zIndex": 71,
+      "pivot": [
+        297.5,
+        385.5
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "parts/mouth_closed.png",
+      "bounds": {
+        "x": 283.5,
+        "y": 381.5,
+        "w": 28.5,
+        "h": 7.5
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "hair_side_R_outside",
+      "name": "hair_side_R_outside",
+      "nameZh": "右鬓 · 外翘发梢",
+      "group": "hair",
+      "zIndex": 72,
+      "pivot": [
+        191,
+        218.5
+      ],
+      "meshCols": 6,
+      "meshRows": 18,
+      "src": "parts/hair_side_R_outside.png",
+      "bounds": {
+        "x": 154.5,
+        "y": 279.5,
+        "w": 46,
+        "h": 149.5
+      },
+      "visible": true,
+      "opacity": 1,
+      "physicsScale": 0.47
+    },
+    {
+      "id": "hair_side_L_outside",
+      "name": "hair_side_L_outside",
+      "nameZh": "左鬓 · 外翘发梢",
+      "group": "hair",
+      "zIndex": 73,
+      "pivot": [
+        403,
+        218.5
+      ],
+      "meshCols": 8,
+      "meshRows": 19,
+      "src": "parts/hair_side_L_outside.png",
+      "bounds": {
+        "x": 395.5,
+        "y": 272.5,
+        "w": 64,
+        "h": 156.5
+      },
+      "visible": true,
+      "opacity": 1,
+      "physicsScale": 0.47
+    },
+    {
+      "id": "hair_side_R",
+      "name": "hair_side_R",
+      "nameZh": "右鬓 · 外束",
+      "group": "hair",
+      "zIndex": 74,
+      "pivot": [
+        191,
+        218.5
+      ],
+      "meshCols": 18,
+      "meshRows": 33,
+      "src": "parts/hair_side_R.png",
+      "bounds": {
+        "x": 149.5,
+        "y": 127,
+        "w": 147,
+        "h": 277
+      },
+      "visible": true,
+      "opacity": 1,
+      "physicsScale": 0.39
+    },
+    {
+      "id": "hair_side_L",
+      "name": "hair_side_L",
+      "nameZh": "左鬓 · 外束",
+      "group": "hair",
+      "zIndex": 75,
+      "pivot": [
+        403,
+        218.5
+      ],
+      "meshCols": 18,
+      "meshRows": 34,
+      "src": "parts/hair_side_L.png",
+      "bounds": {
+        "x": 297.5,
+        "y": 127,
+        "w": 147,
+        "h": 286
+      },
+      "visible": true,
+      "opacity": 1,
+      "physicsScale": 0.39
+    },
+    {
+      "id": "hair_side_R_inner",
+      "name": "hair_side_R_inner",
+      "nameZh": "右鬓 · 脸侧弧",
+      "group": "hair",
+      "zIndex": 76,
+      "pivot": [
+        191,
+        218.5
+      ],
+      "meshCols": 8,
+      "meshRows": 26,
+      "src": "parts/hair_side_R_inner.png",
+      "bounds": {
+        "x": 192,
+        "y": 181.5,
+        "w": 63.5,
+        "h": 219
+      },
+      "visible": true,
+      "opacity": 1,
+      "physicsScale": 0.41
+    },
+    {
+      "id": "hair_side_L_inner",
+      "name": "hair_side_L_inner",
+      "nameZh": "左鬓 · 脸侧弧",
+      "group": "hair",
+      "zIndex": 77,
+      "pivot": [
+        403,
+        218.5
+      ],
+      "meshCols": 8,
+      "meshRows": 26,
+      "src": "parts/hair_side_L_inner.png",
+      "bounds": {
+        "x": 338.5,
+        "y": 181.5,
+        "w": 63.5,
+        "h": 219
+      },
+      "visible": true,
+      "opacity": 1,
+      "physicsScale": 0.41
+    },
+    {
+      "id": "hair_bangs_R_outer",
+      "name": "hair_bangs_R_outer",
+      "nameZh": "右刘海 · 外帘",
+      "group": "hair",
+      "zIndex": 78,
+      "pivot": [
+        297,
+        133.5
+      ],
+      "meshCols": 12,
+      "meshRows": 23,
+      "src": "parts/hair_bangs_R_outer.png",
+      "bounds": {
+        "x": 201,
+        "y": 137.5,
+        "w": 95.5,
+        "h": 192.5
+      },
+      "visible": true,
+      "opacity": 1,
+      "physicsScale": 0.49
+    },
+    {
+      "id": "hair_bangs_L_outer",
+      "name": "hair_bangs_L_outer",
+      "nameZh": "左刘海 · 外帘",
+      "group": "hair",
+      "zIndex": 79,
+      "pivot": [
+        297,
+        133.5
+      ],
+      "meshCols": 12,
+      "meshRows": 23,
+      "src": "parts/hair_bangs_L_outer.png",
+      "bounds": {
+        "x": 297.5,
+        "y": 137.5,
+        "w": 95,
+        "h": 192.5
+      },
+      "visible": true,
+      "opacity": 1,
+      "physicsScale": 0.49
+    },
+    {
+      "id": "hair_bangs_R_side",
+      "name": "hair_bangs_R_side",
+      "nameZh": "右刘海 · 眉梢",
+      "group": "hair",
+      "zIndex": 80,
+      "pivot": [
+        297,
+        133.5
+      ],
+      "meshCols": 10,
+      "meshRows": 22,
+      "src": "parts/hair_bangs_R_side.png",
+      "bounds": {
+        "x": 218.5,
+        "y": 136.5,
+        "w": 78.5,
+        "h": 179
+      },
+      "visible": true,
+      "opacity": 1,
+      "physicsScale": 0.515
+    },
+    {
+      "id": "hair_bangs_L_side",
+      "name": "hair_bangs_L_side",
+      "nameZh": "左刘海 · 眉梢",
+      "group": "hair",
+      "zIndex": 81,
+      "pivot": [
+        297,
+        133.5
+      ],
+      "meshCols": 10,
+      "meshRows": 22,
+      "src": "parts/hair_bangs_L_side.png",
+      "bounds": {
+        "x": 297,
+        "y": 136.5,
+        "w": 78.5,
+        "h": 179
+      },
+      "visible": true,
+      "opacity": 1,
+      "physicsScale": 0.515
+    },
+    {
+      "id": "hair_bangs_R_wisp",
+      "name": "hair_bangs_R_wisp",
+      "nameZh": "右刘海 · 眼前细丝",
+      "group": "hair",
+      "zIndex": 82,
+      "pivot": [
+        297,
+        133.5
+      ],
+      "meshCols": 8,
+      "meshRows": 21,
+      "src": "parts/hair_bangs_R_wisp.png",
+      "bounds": {
+        "x": 230,
+        "y": 138,
+        "w": 67.5,
+        "h": 177
+      },
+      "visible": true,
+      "opacity": 1,
+      "physicsScale": 0.54
+    },
+    {
+      "id": "hair_bangs_L_wisp",
+      "name": "hair_bangs_L_wisp",
+      "nameZh": "左刘海 · 眼前细丝",
+      "group": "hair",
+      "zIndex": 83,
+      "pivot": [
+        297,
+        133.5
+      ],
+      "meshCols": 8,
+      "meshRows": 21,
+      "src": "parts/hair_bangs_L_wisp.png",
+      "bounds": {
+        "x": 296.5,
+        "y": 138,
+        "w": 67.5,
+        "h": 177
+      },
+      "visible": true,
+      "opacity": 1,
+      "physicsScale": 0.54
+    },
+    {
+      "id": "hair_bangs_R_inner",
+      "name": "hair_bangs_R_inner",
+      "nameZh": "右刘海 · 内帘",
+      "group": "hair",
+      "zIndex": 84,
+      "pivot": [
+        297,
+        133.5
+      ],
+      "meshCols": 7,
+      "meshRows": 23,
+      "src": "parts/hair_bangs_R_inner.png",
+      "bounds": {
+        "x": 252,
+        "y": 136,
+        "w": 53,
+        "h": 191.5
+      },
+      "visible": true,
+      "opacity": 1,
+      "physicsScale": 0.565
+    },
+    {
+      "id": "hair_bangs_L_inner",
+      "name": "hair_bangs_L_inner",
+      "nameZh": "左刘海 · 内帘",
+      "group": "hair",
+      "zIndex": 85,
+      "pivot": [
+        297,
+        133.5
+      ],
+      "meshCols": 7,
+      "meshRows": 23,
+      "src": "parts/hair_bangs_L_inner.png",
+      "bounds": {
+        "x": 289,
+        "y": 136,
+        "w": 53,
+        "h": 191.5
+      },
+      "visible": true,
+      "opacity": 1,
+      "physicsScale": 0.565
+    },
+    {
+      "id": "hair_bangs",
+      "name": "hair_bangs",
+      "nameZh": "刘海 · 中央桃瓣",
+      "group": "hair",
+      "zIndex": 86,
+      "pivot": [
+        297,
+        133.5
+      ],
+      "meshCols": 9,
+      "meshRows": 24,
+      "src": "parts/hair_bangs.png",
+      "bounds": {
+        "x": 260.5,
+        "y": 136.5,
+        "w": 72.5,
+        "h": 197.5
+      },
+      "visible": true,
+      "opacity": 1,
+      "physicsScale": 0.59
+    },
+    {
+      "id": "hair_bangs_arc",
+      "name": "hair_bangs_arc",
+      "nameZh": "刘海 · 顶层弧丝",
+      "group": "hair",
+      "zIndex": 87,
+      "pivot": [
+        297,
+        133.5
+      ],
+      "meshCols": 6,
+      "meshRows": 18,
+      "src": "parts/hair_bangs_arc.png",
+      "bounds": {
+        "x": 276,
+        "y": 143,
+        "w": 47,
+        "h": 147.5
+      },
+      "visible": true,
+      "opacity": 1,
+      "physicsScale": 0.68
+    },
+    {
+      "id": "headdress_band",
+      "name": "headdress_band",
+      "nameZh": "双线发箍",
+      "group": "head",
+      "zIndex": 88,
+      "pivot": [
+        297,
+        133.5
+      ],
+      "meshCols": 26,
+      "meshRows": 14,
+      "src": "parts/headdress_band.png",
+      "bounds": {
+        "x": 175.5,
+        "y": 113,
+        "w": 245,
+        "h": 112
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "ahoge",
+      "name": "ahoge",
+      "nameZh": "呆毛 · 月牙",
+      "group": "hair",
+      "zIndex": 89,
+      "pivot": [
+        301,
+        141.5
+      ],
+      "meshCols": 8,
+      "meshRows": 10,
+      "src": "parts/ahoge.png",
+      "bounds": {
+        "x": 272.5,
+        "y": 62.5,
+        "w": 67.5,
+        "h": 82
+      },
+      "visible": true,
+      "opacity": 1,
+      "physicsScale": 0.62
+    },
+    {
+      "id": "brow_R",
+      "name": "brow_R",
+      "nameZh": "右眉",
+      "group": "face",
+      "zIndex": 90,
+      "pivot": [
+        247.5,
+        280.5
+      ],
+      "meshCols": 7,
+      "meshRows": 6,
+      "src": "parts/brow_R.png",
+      "bounds": {
+        "x": 209,
+        "y": 273,
+        "w": 57,
+        "h": 20
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "brow_L",
+      "name": "brow_L",
+      "nameZh": "左眉",
+      "group": "face",
+      "zIndex": 91,
+      "pivot": [
+        346.5,
+        280.5
+      ],
+      "meshCols": 7,
+      "meshRows": 6,
+      "src": "parts/brow_L.png",
+      "bounds": {
+        "x": 328,
+        "y": 273,
+        "w": 57,
+        "h": 20
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "headdress_R_chain",
+      "name": "headdress_R_chain",
+      "nameZh": "金叶 · 主链",
+      "group": "head",
+      "zIndex": 92,
+      "pivot": [
+        161,
+        236.5
+      ],
+      "meshCols": 6,
+      "meshRows": 12,
+      "src": "parts/headdress_R_chain.png",
+      "bounds": {
+        "x": 125.5,
+        "y": 255,
+        "w": 32.5,
+        "h": 102
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "headdress_R_leaf_0",
+      "name": "headdress_R_leaf_0",
+      "nameZh": "垂叶 · 上",
+      "group": "head",
+      "zIndex": 93,
+      "pivot": [
+        161,
+        236.5
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "parts/headdress_R_leaf_0.png",
+      "bounds": {
+        "x": 122.5,
+        "y": 267,
+        "w": 45,
+        "h": 31.5
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "headdress_R_leaf_1",
+      "name": "headdress_R_leaf_1",
+      "nameZh": "垂叶 · 中",
+      "group": "head",
+      "zIndex": 94,
+      "pivot": [
+        161,
+        236.5
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "parts/headdress_R_leaf_1.png",
+      "bounds": {
+        "x": 125,
+        "y": 283,
+        "w": 31,
+        "h": 37
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "headdress_R_leaf_2",
+      "name": "headdress_R_leaf_2",
+      "nameZh": "垂叶 · 下",
+      "group": "head",
+      "zIndex": 95,
+      "pivot": [
+        161,
+        236.5
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "parts/headdress_R_leaf_2.png",
+      "bounds": {
+        "x": 124,
+        "y": 309.5,
+        "w": 24,
+        "h": 28.5
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "headdress_R_silk_0_cap",
+      "name": "headdress_R_silk_0_cap",
+      "nameZh": "短穗银扣",
+      "group": "head",
+      "zIndex": 96,
+      "pivot": [
+        128.5,
+        338.5
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "parts/headdress_R_silk_0_cap.png",
+      "bounds": {
+        "x": 120.5,
+        "y": 331.5,
+        "w": 19,
+        "h": 20
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "headdress_R_silk_0",
+      "name": "headdress_R_silk_0",
+      "nameZh": "短穗穗丝",
+      "group": "head",
+      "zIndex": 97,
+      "pivot": [
+        128.5,
+        338.5
+      ],
+      "meshCols": 6,
+      "meshRows": 7,
+      "src": "parts/headdress_R_silk_0.png",
+      "bounds": {
+        "x": 109.5,
+        "y": 342.5,
+        "w": 26,
+        "h": 55.5
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "headdress_R_silk_1_cap",
+      "name": "headdress_R_silk_1_cap",
+      "nameZh": "长穗银扣",
+      "group": "head",
+      "zIndex": 98,
+      "pivot": [
+        146.5,
+        349.5
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "parts/headdress_R_silk_1_cap.png",
+      "bounds": {
+        "x": 137.5,
+        "y": 344,
+        "w": 18,
+        "h": 18.5
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "headdress_R_silk_1",
+      "name": "headdress_R_silk_1",
+      "nameZh": "长穗穗丝",
+      "group": "head",
+      "zIndex": 99,
+      "pivot": [
+        146.5,
+        349.5
+      ],
+      "meshCols": 6,
+      "meshRows": 7,
+      "src": "parts/headdress_R_silk_1.png",
+      "bounds": {
+        "x": 131.5,
+        "y": 353.5,
+        "w": 31.5,
+        "h": 58
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "headdress_R_gold_0",
+      "name": "headdress_R_gold_0",
+      "nameZh": "花结 · 金环 1",
+      "group": "head",
+      "zIndex": 100,
+      "pivot": [
+        161,
+        236.5
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "parts/headdress_R_gold_0.png",
+      "bounds": {
+        "x": 165.5,
+        "y": 174.5,
+        "w": 29.5,
+        "h": 45
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "headdress_R_gold_1",
+      "name": "headdress_R_gold_1",
+      "nameZh": "花结 · 金环 2",
+      "group": "head",
+      "zIndex": 101,
+      "pivot": [
+        161,
+        236.5
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "parts/headdress_R_gold_1.png",
+      "bounds": {
+        "x": 163.5,
+        "y": 187.5,
+        "w": 38,
+        "h": 46
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "headdress_R_gold_2",
+      "name": "headdress_R_gold_2",
+      "nameZh": "花结 · 金环 3",
+      "group": "head",
+      "zIndex": 102,
+      "pivot": [
+        161,
+        236.5
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "parts/headdress_R_gold_2.png",
+      "bounds": {
+        "x": 159,
+        "y": 224,
+        "w": 37.5,
+        "h": 31.5
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "headdress_R_gold_3",
+      "name": "headdress_R_gold_3",
+      "nameZh": "花结 · 金环 4",
+      "group": "head",
+      "zIndex": 103,
+      "pivot": [
+        161,
+        236.5
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "parts/headdress_R_gold_3.png",
+      "bounds": {
+        "x": 147,
+        "y": 241,
+        "w": 28,
+        "h": 42.5
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "headdress_R_petal_0",
+      "name": "headdress_R_petal_0",
+      "nameZh": "金铃花 · 花瓣 1",
+      "group": "head",
+      "zIndex": 104,
+      "pivot": [
+        161,
+        236.5
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "parts/headdress_R_petal_0.png",
+      "bounds": {
+        "x": 121.5,
+        "y": 237.5,
+        "w": 34.5,
+        "h": 42
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "headdress_R_petal_1",
+      "name": "headdress_R_petal_1",
+      "nameZh": "金铃花 · 花瓣 2",
+      "group": "head",
+      "zIndex": 105,
+      "pivot": [
+        161,
+        236.5
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "parts/headdress_R_petal_1.png",
+      "bounds": {
+        "x": 115,
+        "y": 204,
+        "w": 45,
+        "h": 41
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "headdress_R_petal_2",
+      "name": "headdress_R_petal_2",
+      "nameZh": "金铃花 · 花瓣 3",
+      "group": "head",
+      "zIndex": 106,
+      "pivot": [
+        161,
+        236.5
+      ],
+      "meshCols": 6,
+      "meshRows": 8,
+      "src": "parts/headdress_R_petal_2.png",
+      "bounds": {
+        "x": 144.5,
+        "y": 175,
+        "w": 32.5,
+        "h": 62
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "headdress_R_heart",
+      "name": "headdress_R_heart",
+      "nameZh": "金铃花 · 花心",
+      "group": "head",
+      "zIndex": 107,
+      "pivot": [
+        161,
+        236.5
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "parts/headdress_R_heart.png",
+      "bounds": {
+        "x": 148,
+        "y": 222.5,
+        "w": 24.5,
+        "h": 28
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "headdress_L_petal_0",
+      "name": "headdress_L_petal_0",
+      "nameZh": "白堇花 · 花瓣 1",
+      "group": "head",
+      "zIndex": 108,
+      "pivot": [
+        426.5,
+        250
+      ],
+      "meshCols": 6,
+      "meshRows": 9,
+      "src": "parts/headdress_L_petal_0.png",
+      "bounds": {
+        "x": 419,
+        "y": 183.5,
+        "w": 32,
+        "h": 70.5
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "headdress_L_petal_1",
+      "name": "headdress_L_petal_1",
+      "nameZh": "白堇花 · 花瓣 2",
+      "group": "head",
+      "zIndex": 109,
+      "pivot": [
+        426.5,
+        250
+      ],
+      "meshCols": 6,
+      "meshRows": 7,
+      "src": "parts/headdress_L_petal_1.png",
+      "bounds": {
+        "x": 423.5,
+        "y": 218,
+        "w": 44,
+        "h": 52.5
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "headdress_L_petal_2",
+      "name": "headdress_L_petal_2",
+      "nameZh": "白堇花 · 花瓣 3",
+      "group": "head",
+      "zIndex": 110,
+      "pivot": [
+        426.5,
+        250
+      ],
+      "meshCols": 6,
+      "meshRows": 7,
+      "src": "parts/headdress_L_petal_2.png",
+      "bounds": {
+        "x": 420.5,
+        "y": 246.5,
+        "w": 32,
+        "h": 58
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "headdress_L_petal_3",
+      "name": "headdress_L_petal_3",
+      "nameZh": "白堇花 · 花瓣 4",
+      "group": "head",
+      "zIndex": 111,
+      "pivot": [
+        426.5,
+        250
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "parts/headdress_L_petal_3.png",
+      "bounds": {
+        "x": 400.5,
+        "y": 251,
+        "w": 28.5,
+        "h": 46
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "headdress_L_petal_4",
+      "name": "headdress_L_petal_4",
+      "nameZh": "白堇花 · 花瓣 5",
+      "group": "head",
+      "zIndex": 112,
+      "pivot": [
+        426.5,
+        250
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "parts/headdress_L_petal_4.png",
+      "bounds": {
+        "x": 383,
+        "y": 215,
+        "w": 41.5,
+        "h": 42.5
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "headdress_L_petal_5",
+      "name": "headdress_L_petal_5",
+      "nameZh": "白堇花 · 花瓣 6",
+      "group": "head",
+      "zIndex": 113,
+      "pivot": [
+        426.5,
+        250
+      ],
+      "meshCols": 6,
+      "meshRows": 9,
+      "src": "parts/headdress_L_petal_5.png",
+      "bounds": {
+        "x": 408,
+        "y": 183,
+        "w": 32.5,
+        "h": 69
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "headdress_L_heart",
+      "name": "headdress_L_heart",
+      "nameZh": "白堇花 · 花心",
+      "group": "head",
+      "zIndex": 114,
+      "pivot": [
+        426.5,
+        250
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "parts/headdress_L_heart.png",
+      "bounds": {
+        "x": 417.5,
+        "y": 237.5,
+        "w": 17.5,
+        "h": 23.5
+      },
+      "visible": true,
+      "opacity": 1
+    }
+  ]
+}

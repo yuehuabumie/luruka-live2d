@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "name": "璐璐卡",
+  "description": "粉色双辫、兽耳与流苏花饰的半身角色，包含 115 个部件。",
+  "author": "yuehuabumie",
+  "license": "See characters/luruka/LICENSE.md",
+  "characters": [
+    {
+      "id": "luruka",
+      "pack": "characters/luruka/pack.json"
+    }
+  ]
+}

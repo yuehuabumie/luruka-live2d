@@ -1,0 +1,1279 @@
+{
+  "master": "master.png",
+  "size": [
+    1188,
+    1584
+  ],
+  "offset": [
+    34,
+    80
+  ],
+  "registration": "Texture rectangles in pixels on the padded master canvas. Offset is the original portrait origin on this canvas.",
+  "layers": [
+    {
+      "id": "cat_ear_R",
+      "nameZh": "右耳 · 外廓",
+      "layer": -20,
+      "texture": [
+        232,
+        123,
+        257,
+        329
+      ]
+    },
+    {
+      "id": "cat_ear_L",
+      "nameZh": "左耳 · 外廓",
+      "layer": -19,
+      "texture": [
+        699,
+        123,
+        257,
+        329
+      ]
+    },
+    {
+      "id": "cat_ear_R_inner",
+      "nameZh": "右耳 · 内耳底",
+      "layer": -18,
+      "texture": [
+        243,
+        143,
+        163,
+        290
+      ]
+    },
+    {
+      "id": "cat_ear_L_inner",
+      "nameZh": "左耳 · 内耳底",
+      "layer": -17,
+      "texture": [
+        782,
+        143,
+        163,
+        290
+      ]
+    },
+    {
+      "id": "cat_ear_R_light",
+      "nameZh": "右耳 · 耳尖高光",
+      "layer": -16,
+      "texture": [
+        236,
+        126,
+        175,
+        134
+      ]
+    },
+    {
+      "id": "cat_ear_L_light",
+      "nameZh": "左耳 · 耳尖高光",
+      "layer": -15,
+      "texture": [
+        777,
+        126,
+        175,
+        134
+      ]
+    },
+    {
+      "id": "cat_ear_R_root",
+      "nameZh": "右耳 · 耳根投影",
+      "layer": -14,
+      "texture": [
+        268,
+        276,
+        204,
+        175
+      ]
+    },
+    {
+      "id": "cat_ear_L_root",
+      "nameZh": "左耳 · 耳根投影",
+      "layer": -13,
+      "texture": [
+        715,
+        274,
+        208,
+        177
+      ]
+    },
+    {
+      "id": "cat_ear_R_fluff",
+      "nameZh": "右耳 · 绒毛底",
+      "layer": -12,
+      "texture": [
+        263,
+        257,
+        156,
+        185
+      ]
+    },
+    {
+      "id": "cat_ear_L_fluff",
+      "nameZh": "左耳 · 绒毛底",
+      "layer": -11,
+      "texture": [
+        769,
+        257,
+        156,
+        185
+      ]
+    },
+    {
+      "id": "cat_ear_R_tuft",
+      "nameZh": "右耳 · 绒尖亮面",
+      "layer": -10,
+      "texture": [
+        270,
+        268,
+        124,
+        87
+      ]
+    },
+    {
+      "id": "cat_ear_L_tuft",
+      "nameZh": "左耳 · 绒尖亮面",
+      "layer": -9,
+      "texture": [
+        794,
+        268,
+        124,
+        87
+      ]
+    },
+    {
+      "id": "back_hair",
+      "nameZh": "后发 · 内层暗部",
+      "layer": 0,
+      "texture": [
+        304,
+        233,
+        579,
+        641
+      ]
+    },
+    {
+      "id": "tail",
+      "nameZh": "蓬尾 · 腰侧",
+      "layer": 1,
+      "texture": [
+        676,
+        862,
+        492,
+        550
+      ]
+    },
+    {
+      "id": "arm_R",
+      "nameZh": "右振袖",
+      "layer": 2,
+      "texture": [
+        157,
+        942,
+        264,
+        485
+      ]
+    },
+    {
+      "id": "arm_L",
+      "nameZh": "左振袖",
+      "layer": 3,
+      "texture": [
+        760,
+        943,
+        260,
+        484
+      ]
+    },
+    {
+      "id": "body_lining",
+      "nameZh": "和服 · 腰背与肩底",
+      "layer": 3.2,
+      "texture": [
+        343,
+        879,
+        487,
+        497
+      ]
+    },
+    {
+      "id": "body_throat",
+      "nameZh": "颈部 · 领口衔接",
+      "layer": 3.5,
+      "texture": [
+        512,
+        827,
+        157,
+        170
+      ]
+    },
+    {
+      "id": "body_inner",
+      "nameZh": "颈部与襦领底",
+      "layer": 4,
+      "texture": [
+        533,
+        751,
+        123,
+        214
+      ]
+    },
+    {
+      "id": "neck_shadow",
+      "nameZh": "下颌投影",
+      "layer": 5,
+      "texture": [
+        527,
+        782,
+        137,
+        113
+      ]
+    },
+    {
+      "id": "body_robe",
+      "nameZh": "和服衣身",
+      "layer": 6,
+      "texture": [
+        336,
+        864,
+        493,
+        412
+      ]
+    },
+    {
+      "id": "body_lapel",
+      "nameZh": "交领 · 黑金内衬",
+      "layer": 7,
+      "texture": [
+        465,
+        865,
+        248,
+        159
+      ]
+    },
+    {
+      "id": "body_border",
+      "nameZh": "右襟 · 金边",
+      "layer": 8,
+      "texture": [
+        455,
+        920,
+        235,
+        358
+      ]
+    },
+    {
+      "id": "body_obi",
+      "nameZh": "腰封 · 靛蓝",
+      "layer": 9,
+      "texture": [
+        385,
+        1295,
+        406,
+        132
+      ]
+    },
+    {
+      "id": "body_sash_R",
+      "nameZh": "金带 · 后缘",
+      "layer": 10,
+      "texture": [
+        384,
+        1266,
+        212,
+        64
+      ]
+    },
+    {
+      "id": "body_sash_L",
+      "nameZh": "金带 · 前缘",
+      "layer": 11,
+      "texture": [
+        517,
+        1270,
+        275,
+        64
+      ]
+    },
+    {
+      "id": "twintail_R",
+      "nameZh": "右辫 · 辫根",
+      "layer": 18,
+      "texture": [
+        356,
+        747,
+        180,
+        140
+      ]
+    },
+    {
+      "id": "twintail_R_fold",
+      "nameZh": "右辫 · 肩前编结",
+      "layer": 19,
+      "texture": [
+        374,
+        855,
+        144,
+        94
+      ]
+    },
+    {
+      "id": "twintail_R_upper",
+      "nameZh": "右辫 · 上束",
+      "layer": 20,
+      "texture": [
+        374,
+        931,
+        112,
+        99
+      ]
+    },
+    {
+      "id": "twintail_R_cuff",
+      "nameZh": "右辫 · 黑金束扣",
+      "layer": 21,
+      "texture": [
+        379,
+        998,
+        88,
+        122
+      ]
+    },
+    {
+      "id": "twintail_R_mid",
+      "nameZh": "右辫 · 中束",
+      "layer": 22,
+      "texture": [
+        367,
+        1098,
+        84,
+        123
+      ]
+    },
+    {
+      "id": "twintail_R_low",
+      "nameZh": "右辫 · 下束",
+      "layer": 23,
+      "texture": [
+        354,
+        1193,
+        85,
+        147
+      ]
+    },
+    {
+      "id": "twintail_R_tip",
+      "nameZh": "右辫 · 发梢",
+      "layer": 24,
+      "texture": [
+        359,
+        1297,
+        72,
+        139
+      ]
+    },
+    {
+      "id": "twintail_L",
+      "nameZh": "左辫 · 辫根",
+      "layer": 26,
+      "texture": [
+        655,
+        747,
+        181,
+        140
+      ]
+    },
+    {
+      "id": "twintail_L_fold",
+      "nameZh": "左辫 · 肩前编结",
+      "layer": 27,
+      "texture": [
+        677,
+        855,
+        132,
+        94
+      ]
+    },
+    {
+      "id": "twintail_L_upper",
+      "nameZh": "左辫 · 上束",
+      "layer": 28,
+      "texture": [
+        691,
+        931,
+        108,
+        99
+      ]
+    },
+    {
+      "id": "twintail_L_cuff",
+      "nameZh": "左辫 · 黑金束扣",
+      "layer": 29,
+      "texture": [
+        707,
+        998,
+        85,
+        122
+      ]
+    },
+    {
+      "id": "twintail_L_mid",
+      "nameZh": "左辫 · 中束",
+      "layer": 30,
+      "texture": [
+        722,
+        1098,
+        83,
+        123
+      ]
+    },
+    {
+      "id": "twintail_L_low",
+      "nameZh": "左辫 · 下束",
+      "layer": 31,
+      "texture": [
+        730,
+        1193,
+        84,
+        147
+      ]
+    },
+    {
+      "id": "twintail_L_tip",
+      "nameZh": "左辫 · 发梢",
+      "layer": 32,
+      "texture": [
+        729,
+        1297,
+        83,
+        138
+      ]
+    },
+    {
+      "id": "face_base",
+      "nameZh": "脸底 · 额头至下颌",
+      "layer": 40,
+      "texture": [
+        381,
+        329,
+        433,
+        525
+      ]
+    },
+    {
+      "id": "nose",
+      "nameZh": "鼻尖 · 柔光",
+      "layer": 41,
+      "texture": [
+        577,
+        684,
+        33,
+        37
+      ]
+    },
+    {
+      "id": "face_extra_R",
+      "nameZh": "右颊 · 排线",
+      "layer": 42,
+      "texture": [
+        441,
+        701,
+        90,
+        42
+      ]
+    },
+    {
+      "id": "face_extra_L",
+      "nameZh": "左颊 · 排线",
+      "layer": 43,
+      "texture": [
+        658,
+        701,
+        90,
+        42
+      ]
+    },
+    {
+      "id": "blush_R",
+      "nameZh": "右颊 · 羞红",
+      "layer": 44,
+      "texture": [
+        400,
+        678,
+        172,
+        94
+      ]
+    },
+    {
+      "id": "blush_L",
+      "nameZh": "左颊 · 羞红",
+      "layer": 45,
+      "texture": [
+        617,
+        678,
+        172,
+        94
+      ]
+    },
+    {
+      "id": "eye_R_sclera",
+      "nameZh": "右眼白",
+      "layer": 46,
+      "texture": [
+        430,
+        620,
+        113,
+        75
+      ]
+    },
+    {
+      "id": "eye_L_sclera",
+      "nameZh": "左眼白",
+      "layer": 47,
+      "texture": [
+        645,
+        620,
+        113,
+        75
+      ]
+    },
+    {
+      "id": "eye_R_iris",
+      "nameZh": "右虹膜 · 完整圆盘",
+      "layer": 48,
+      "texture": [
+        456,
+        615,
+        78,
+        86
+      ]
+    },
+    {
+      "id": "eye_L_iris",
+      "nameZh": "左虹膜 · 完整圆盘",
+      "layer": 49,
+      "texture": [
+        654,
+        615,
+        78,
+        86
+      ]
+    },
+    {
+      "id": "eye_R_pupil",
+      "nameZh": "右瞳心",
+      "layer": 50,
+      "texture": [
+        483,
+        644,
+        24,
+        26
+      ]
+    },
+    {
+      "id": "eye_L_pupil",
+      "nameZh": "左瞳心",
+      "layer": 51,
+      "texture": [
+        681,
+        644,
+        24,
+        26
+      ]
+    },
+    {
+      "id": "eye_R_highlight_main",
+      "nameZh": "右主高光",
+      "layer": 52,
+      "texture": [
+        485,
+        625,
+        20,
+        26
+      ]
+    },
+    {
+      "id": "eye_L_highlight_main",
+      "nameZh": "左主高光",
+      "layer": 53,
+      "texture": [
+        683,
+        625,
+        20,
+        26
+      ]
+    },
+    {
+      "id": "eye_R_highlight_sub",
+      "nameZh": "右侧高光",
+      "layer": 54,
+      "texture": [
+        455,
+        660,
+        76,
+        16
+      ]
+    },
+    {
+      "id": "eye_L_highlight_sub",
+      "nameZh": "左侧高光",
+      "layer": 55,
+      "texture": [
+        653,
+        660,
+        76,
+        16
+      ]
+    },
+    {
+      "id": "eye_R_starry",
+      "nameZh": "右星芒",
+      "layer": 56,
+      "texture": [
+        451,
+        614,
+        81,
+        87
+      ]
+    },
+    {
+      "id": "eye_L_starry",
+      "nameZh": "左星芒",
+      "layer": 57,
+      "texture": [
+        656,
+        614,
+        81,
+        87
+      ]
+    },
+    {
+      "id": "eye_R_lashes_lower",
+      "nameZh": "右下睫线",
+      "layer": 58,
+      "texture": [
+        435,
+        664,
+        108,
+        32
+      ]
+    },
+    {
+      "id": "eye_L_lashes_lower",
+      "nameZh": "左下睫线",
+      "layer": 59,
+      "texture": [
+        645,
+        664,
+        108,
+        32
+      ]
+    },
+    {
+      "id": "eye_R_lashes_upper",
+      "nameZh": "右眼线与上睫",
+      "layer": 60,
+      "texture": [
+        408,
+        611,
+        138,
+        78
+      ]
+    },
+    {
+      "id": "eye_L_lashes_upper",
+      "nameZh": "左眼线与上睫",
+      "layer": 61,
+      "texture": [
+        642,
+        611,
+        138,
+        78
+      ]
+    },
+    {
+      "id": "eye_R_crease",
+      "nameZh": "右眼褶",
+      "layer": 62,
+      "texture": [
+        454,
+        601,
+        76,
+        21
+      ]
+    },
+    {
+      "id": "eye_L_crease",
+      "nameZh": "左眼褶",
+      "layer": 63,
+      "texture": [
+        658,
+        601,
+        75,
+        20
+      ]
+    },
+    {
+      "id": "eye_R_closed",
+      "nameZh": "右闭合眼线",
+      "layer": 64,
+      "texture": [
+        415,
+        653,
+        126,
+        30
+      ]
+    },
+    {
+      "id": "eye_L_closed",
+      "nameZh": "左闭合眼线",
+      "layer": 65,
+      "texture": [
+        647,
+        653,
+        126,
+        30
+      ]
+    },
+    {
+      "id": "mouth_cavity",
+      "nameZh": "口腔",
+      "layer": 71,
+      "texture": [
+        564,
+        760,
+        62,
+        33
+      ]
+    },
+    {
+      "id": "mouth_tongue",
+      "nameZh": "舌尖",
+      "layer": 72,
+      "texture": [
+        570,
+        775,
+        50,
+        28
+      ]
+    },
+    {
+      "id": "mouth_teeth",
+      "nameZh": "上齿",
+      "layer": 73,
+      "texture": [
+        564,
+        758,
+        63,
+        19
+      ]
+    },
+    {
+      "id": "mouth_lip_open",
+      "nameZh": "开口唇线",
+      "layer": 74,
+      "texture": [
+        563,
+        759,
+        64,
+        34
+      ]
+    },
+    {
+      "id": "mouth_pout",
+      "nameZh": "嘟嘴",
+      "layer": 75,
+      "texture": [
+        582,
+        762,
+        26,
+        20
+      ]
+    },
+    {
+      "id": "mouth_closed",
+      "nameZh": "闭口微笑",
+      "layer": 76,
+      "texture": [
+        567,
+        763,
+        57,
+        15
+      ]
+    },
+    {
+      "id": "hair_side_R_outside",
+      "nameZh": "右鬓 · 外翘发梢",
+      "layer": 98,
+      "texture": [
+        309,
+        559,
+        92,
+        299
+      ]
+    },
+    {
+      "id": "hair_side_L_outside",
+      "nameZh": "左鬓 · 外翘发梢",
+      "layer": 99,
+      "texture": [
+        791,
+        545,
+        128,
+        313
+      ]
+    },
+    {
+      "id": "hair_side_R",
+      "nameZh": "右鬓 · 外束",
+      "layer": 100,
+      "texture": [
+        299,
+        254,
+        294,
+        554
+      ]
+    },
+    {
+      "id": "hair_side_L",
+      "nameZh": "左鬓 · 外束",
+      "layer": 101,
+      "texture": [
+        595,
+        254,
+        294,
+        572
+      ]
+    },
+    {
+      "id": "hair_side_R_inner",
+      "nameZh": "右鬓 · 脸侧弧",
+      "layer": 104,
+      "texture": [
+        384,
+        363,
+        127,
+        438
+      ]
+    },
+    {
+      "id": "hair_side_L_inner",
+      "nameZh": "左鬓 · 脸侧弧",
+      "layer": 105,
+      "texture": [
+        677,
+        363,
+        127,
+        438
+      ]
+    },
+    {
+      "id": "hair_bangs_R_outer",
+      "nameZh": "右刘海 · 外帘",
+      "layer": 106,
+      "texture": [
+        402,
+        275,
+        191,
+        385
+      ]
+    },
+    {
+      "id": "hair_bangs_L_outer",
+      "nameZh": "左刘海 · 外帘",
+      "layer": 107,
+      "texture": [
+        595,
+        275,
+        190,
+        385
+      ]
+    },
+    {
+      "id": "hair_bangs_R_side",
+      "nameZh": "右刘海 · 眉梢",
+      "layer": 108,
+      "texture": [
+        437,
+        273,
+        157,
+        358
+      ]
+    },
+    {
+      "id": "hair_bangs_L_side",
+      "nameZh": "左刘海 · 眉梢",
+      "layer": 109,
+      "texture": [
+        594,
+        273,
+        157,
+        358
+      ]
+    },
+    {
+      "id": "hair_bangs_R_wisp",
+      "nameZh": "右刘海 · 眼前细丝",
+      "layer": 110,
+      "texture": [
+        460,
+        276,
+        135,
+        354
+      ]
+    },
+    {
+      "id": "hair_bangs_L_wisp",
+      "nameZh": "左刘海 · 眼前细丝",
+      "layer": 111,
+      "texture": [
+        593,
+        276,
+        135,
+        354
+      ]
+    },
+    {
+      "id": "hair_bangs_R_inner",
+      "nameZh": "右刘海 · 内帘",
+      "layer": 112,
+      "texture": [
+        504,
+        272,
+        106,
+        383
+      ]
+    },
+    {
+      "id": "hair_bangs_L_inner",
+      "nameZh": "左刘海 · 内帘",
+      "layer": 113,
+      "texture": [
+        578,
+        272,
+        106,
+        383
+      ]
+    },
+    {
+      "id": "hair_bangs",
+      "nameZh": "刘海 · 中央桃瓣",
+      "layer": 115,
+      "texture": [
+        521,
+        273,
+        145,
+        395
+      ]
+    },
+    {
+      "id": "hair_bangs_arc",
+      "nameZh": "刘海 · 顶层弧丝",
+      "layer": 116,
+      "texture": [
+        552,
+        286,
+        94,
+        295
+      ]
+    },
+    {
+      "id": "headdress_band",
+      "nameZh": "双线发箍",
+      "layer": 117,
+      "texture": [
+        351,
+        226,
+        490,
+        224
+      ]
+    },
+    {
+      "id": "ahoge",
+      "nameZh": "呆毛 · 月牙",
+      "layer": 119,
+      "texture": [
+        545,
+        125,
+        135,
+        164
+      ]
+    },
+    {
+      "id": "brow_R",
+      "nameZh": "右眉",
+      "layer": 125,
+      "texture": [
+        418,
+        546,
+        114,
+        40
+      ]
+    },
+    {
+      "id": "brow_L",
+      "nameZh": "左眉",
+      "layer": 126,
+      "texture": [
+        656,
+        546,
+        114,
+        40
+      ]
+    },
+    {
+      "id": "headdress_R_chain",
+      "nameZh": "金叶 · 主链",
+      "layer": 135,
+      "texture": [
+        251,
+        510,
+        65,
+        204
+      ]
+    },
+    {
+      "id": "headdress_R_leaf_0",
+      "nameZh": "垂叶 · 上",
+      "layer": 136,
+      "texture": [
+        245,
+        534,
+        90,
+        63
+      ]
+    },
+    {
+      "id": "headdress_R_leaf_1",
+      "nameZh": "垂叶 · 中",
+      "layer": 137,
+      "texture": [
+        250,
+        566,
+        62,
+        74
+      ]
+    },
+    {
+      "id": "headdress_R_leaf_2",
+      "nameZh": "垂叶 · 下",
+      "layer": 138,
+      "texture": [
+        248,
+        619,
+        48,
+        57
+      ]
+    },
+    {
+      "id": "headdress_R_silk_0_cap",
+      "nameZh": "短穗银扣",
+      "layer": 139,
+      "texture": [
+        241,
+        663,
+        38,
+        40
+      ]
+    },
+    {
+      "id": "headdress_R_silk_0",
+      "nameZh": "短穗穗丝",
+      "layer": 140,
+      "texture": [
+        219,
+        685,
+        52,
+        111
+      ]
+    },
+    {
+      "id": "headdress_R_silk_1_cap",
+      "nameZh": "长穗银扣",
+      "layer": 141,
+      "texture": [
+        275,
+        688,
+        36,
+        37
+      ]
+    },
+    {
+      "id": "headdress_R_silk_1",
+      "nameZh": "长穗穗丝",
+      "layer": 142,
+      "texture": [
+        263,
+        707,
+        63,
+        116
+      ]
+    },
+    {
+      "id": "headdress_R_gold_0",
+      "nameZh": "花结 · 金环 1",
+      "layer": 143,
+      "texture": [
+        331,
+        349,
+        59,
+        90
+      ]
+    },
+    {
+      "id": "headdress_R_gold_1",
+      "nameZh": "花结 · 金环 2",
+      "layer": 144,
+      "texture": [
+        327,
+        375,
+        76,
+        92
+      ]
+    },
+    {
+      "id": "headdress_R_gold_2",
+      "nameZh": "花结 · 金环 3",
+      "layer": 145,
+      "texture": [
+        318,
+        448,
+        75,
+        63
+      ]
+    },
+    {
+      "id": "headdress_R_gold_3",
+      "nameZh": "花结 · 金环 4",
+      "layer": 146,
+      "texture": [
+        294,
+        482,
+        56,
+        85
+      ]
+    },
+    {
+      "id": "headdress_R_petal_0",
+      "nameZh": "金铃花 · 花瓣 1",
+      "layer": 147,
+      "texture": [
+        243,
+        475,
+        69,
+        84
+      ]
+    },
+    {
+      "id": "headdress_R_petal_1",
+      "nameZh": "金铃花 · 花瓣 2",
+      "layer": 148,
+      "texture": [
+        230,
+        408,
+        90,
+        82
+      ]
+    },
+    {
+      "id": "headdress_R_petal_2",
+      "nameZh": "金铃花 · 花瓣 3",
+      "layer": 149,
+      "texture": [
+        289,
+        350,
+        65,
+        124
+      ]
+    },
+    {
+      "id": "headdress_R_heart",
+      "nameZh": "金铃花 · 花心",
+      "layer": 150,
+      "texture": [
+        296,
+        445,
+        49,
+        56
+      ]
+    },
+    {
+      "id": "headdress_L_petal_0",
+      "nameZh": "白堇花 · 花瓣 1",
+      "layer": 151,
+      "texture": [
+        838,
+        367,
+        64,
+        141
+      ]
+    },
+    {
+      "id": "headdress_L_petal_1",
+      "nameZh": "白堇花 · 花瓣 2",
+      "layer": 152,
+      "texture": [
+        847,
+        436,
+        88,
+        105
+      ]
+    },
+    {
+      "id": "headdress_L_petal_2",
+      "nameZh": "白堇花 · 花瓣 3",
+      "layer": 153,
+      "texture": [
+        841,
+        493,
+        64,
+        116
+      ]
+    },
+    {
+      "id": "headdress_L_petal_3",
+      "nameZh": "白堇花 · 花瓣 4",
+      "layer": 154,
+      "texture": [
+        801,
+        502,
+        57,
+        92
+      ]
+    },
+    {
+      "id": "headdress_L_petal_4",
+      "nameZh": "白堇花 · 花瓣 5",
+      "layer": 155,
+      "texture": [
+        766,
+        430,
+        83,
+        85
+      ]
+    },
+    {
+      "id": "headdress_L_petal_5",
+      "nameZh": "白堇花 · 花瓣 6",
+      "layer": 156,
+      "texture": [
+        816,
+        366,
+        65,
+        138
+      ]
+    },
+    {
+      "id": "headdress_L_heart",
+      "nameZh": "白堇花 · 花心",
+      "layer": 157,
+      "texture": [
+        835,
+        475,
+        35,
+        47
+      ]
+    }
+  ]
+}

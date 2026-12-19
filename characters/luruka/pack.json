@@ -1,0 +1,77 @@
+{
+  "schema": 1,
+  "id": "luruka",
+  "order": 100,
+  "accent": "#D3628A",
+  "assetBase": ".",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": [
+      "avatar.png"
+    ],
+    "badgeStyle": "portrait"
+  },
+  "license": "See LICENSE.md",
+  "render": {
+    "collarTop": 0.55,
+    "lashBend": true,
+    "mouthLine": true,
+    "bangsShadow": {
+      "alpha": 0.055,
+      "offsetY": 2
+    },
+    "eyeGaze": {
+      "irisX": 7,
+      "irisUpY": 3.2,
+      "irisDownY": 4,
+      "pupilX": 7,
+      "pupilUpY": 3.2,
+      "pupilDownY": 4,
+      "highlightMainX": 6.4,
+      "highlightMainY": 3,
+      "highlightSubX": 6.2,
+      "highlightSubY": 3
+    }
+  },
+  "i18n": {
+    "zh-CN": {
+      "name": "璐璐卡",
+      "tagline": "樱粉双辫与紫藤流苏",
+      "featureHint": "樱粉双辫与紫藤流苏",
+      "studioTitle": "璐璐卡 Studio",
+      "keywords": "璐璐卡 luruka lu lu ka"
+    },
+    "zh-TW": {
+      "name": "璐璐卡",
+      "tagline": "櫻粉雙辮與紫藤流蘇",
+      "featureHint": "櫻粉雙辮與紫藤流蘇",
+      "studioTitle": "璐璐卡 Studio",
+      "keywords": "璐璐卡 luruka lu lu ka"
+    },
+    "en": {
+      "name": "璐璐卡",
+      "tagline": "Pink braids and lilac tassels",
+      "featureHint": "Pink braids and lilac tassels",
+      "studioTitle": "璐璐卡 Studio",
+      "keywords": "璐璐卡 luruka lu lu ka"
+    },
+    "ja": {
+      "name": "璐璐卡",
+      "tagline": "桜色の三つ編みと藤色の房飾り",
+      "featureHint": "桜色の三つ編みと藤色の房飾り",
+      "studioTitle": "璐璐卡 Studio",
+      "keywords": "璐璐卡 luruka lu lu ka"
+    },
+    "ko": {
+      "name": "璐璐卡",
+      "tagline": "분홍 땋은 머리와 보랏빛 술",
+      "featureHint": "분홍 땋은 머리와 보랏빛 술",
+      "studioTitle": "璐璐卡 Studio",
+      "keywords": "璐璐卡 luruka lu lu ka"
+    }
+  },
+  "creator": {
+    "name": "yuehuabumie",
+    "url": "https://github.com/yuehuabumie"
+  }
+}
