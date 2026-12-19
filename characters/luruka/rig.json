@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "modelName": "璐璐卡",
-  "version": "3.0.0",
+  "version": "3.0.1",
   "headPivot": [
     297,
     409
@@ -939,10 +939,10 @@
       "meshRows": 15,
       "src": "parts/twintail_R.png",
       "bounds": {
-        "x": 178,
-        "y": 373.5,
-        "w": 90,
-        "h": 70
+        "x": 181,
+        "y": 345.5,
+        "w": 91.5,
+        "h": 98
       },
       "visible": true,
       "opacity": 1,
@@ -1100,10 +1100,10 @@
       "meshRows": 15,
       "src": "parts/twintail_L.png",
       "bounds": {
-        "x": 327.5,
-        "y": 373.5,
-        "w": 90.5,
-        "h": 70
+        "x": 323,
+        "y": 346.5,
+        "w": 92.5,
+        "h": 97
       },
       "visible": true,
       "opacity": 1,
@@ -1985,10 +1985,10 @@
       "meshRows": 18,
       "src": "parts/hair_side_R_outside.png",
       "bounds": {
-        "x": 154.5,
+        "x": 153.5,
         "y": 279.5,
-        "w": 46,
-        "h": 149.5
+        "w": 39.5,
+        "h": 147
       },
       "visible": true,
       "opacity": 1,
@@ -2004,14 +2004,14 @@
         403,
         218.5
       ],
-      "meshCols": 8,
-      "meshRows": 19,
+      "meshCols": 7,
+      "meshRows": 16,
       "src": "parts/hair_side_L_outside.png",
       "bounds": {
-        "x": 395.5,
-        "y": 272.5,
-        "w": 64,
-        "h": 156.5
+        "x": 406.5,
+        "y": 296,
+        "w": 53,
+        "h": 131.5
       },
       "visible": true,
       "opacity": 1,
@@ -2034,7 +2034,7 @@
         "x": 149.5,
         "y": 127,
         "w": 147,
-        "h": 277
+        "h": 278
       },
       "visible": true,
       "opacity": 1,
@@ -2051,13 +2051,13 @@
         218.5
       ],
       "meshCols": 18,
-      "meshRows": 34,
+      "meshRows": 33,
       "src": "parts/hair_side_L.png",
       "bounds": {
         "x": 297.5,
         "y": 127,
         "w": 147,
-        "h": 286
+        "h": 278
       },
       "visible": true,
       "opacity": 1,
@@ -2074,13 +2074,13 @@
         218.5
       ],
       "meshCols": 8,
-      "meshRows": 26,
+      "meshRows": 24,
       "src": "parts/hair_side_R_inner.png",
       "bounds": {
         "x": 192,
         "y": 181.5,
         "w": 63.5,
-        "h": 219
+        "h": 202
       },
       "visible": true,
       "opacity": 1,
@@ -2097,13 +2097,13 @@
         218.5
       ],
       "meshCols": 8,
-      "meshRows": 26,
+      "meshRows": 24,
       "src": "parts/hair_side_L_inner.png",
       "bounds": {
         "x": 338.5,
         "y": 181.5,
         "w": 63.5,
-        "h": 219
+        "h": 202
       },
       "visible": true,
       "opacity": 1,
