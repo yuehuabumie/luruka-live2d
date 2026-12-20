@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "modelName": "璐璐卡",
-  "version": "3.0.2",
+  "version": "3.0.3",
   "headPivot": [
     297,
     409
@@ -928,331 +928,55 @@
     {
       "id": "twintail_R",
       "name": "twintail_R",
-      "nameZh": "右辫 · 辫根",
+      "nameZh": "右辫 · 整束",
       "group": "hair",
       "zIndex": 26,
       "pivot": [
         214,
         402
       ],
-      "meshCols": 12,
-      "meshRows": 15,
+      "meshCols": 14,
+      "meshRows": 48,
       "src": "parts/twintail_R.png",
       "bounds": {
-        "x": 181,
-        "y": 345.5,
-        "w": 91.5,
-        "h": 98
-      },
-      "visible": true,
-      "opacity": 1,
-      "physicsScale": 0.45
-    },
-    {
-      "id": "twintail_R_fold",
-      "name": "twintail_R_fold",
-      "nameZh": "右辫 · 肩前编结",
-      "group": "hair",
-      "zIndex": 27,
-      "pivot": [
-        214,
-        402
-      ],
-      "meshCols": 12,
-      "meshRows": 15,
-      "src": "parts/twintail_R_fold.png",
-      "bounds": {
-        "x": 187,
-        "y": 427.5,
-        "w": 72,
-        "h": 47
-      },
-      "visible": true,
-      "opacity": 1,
-      "physicsScale": 0.45
-    },
-    {
-      "id": "twintail_R_upper",
-      "name": "twintail_R_upper",
-      "nameZh": "右辫 · 上束",
-      "group": "hair",
-      "zIndex": 28,
-      "pivot": [
-        214,
-        402
-      ],
-      "meshCols": 12,
-      "meshRows": 15,
-      "src": "parts/twintail_R_upper.png",
-      "bounds": {
-        "x": 187,
-        "y": 465.5,
-        "w": 56,
-        "h": 49.5
-      },
-      "visible": true,
-      "opacity": 1,
-      "physicsScale": 0.45
-    },
-    {
-      "id": "twintail_R_cuff",
-      "name": "twintail_R_cuff",
-      "nameZh": "右辫 · 黑金束扣",
-      "group": "hair",
-      "zIndex": 29,
-      "pivot": [
-        214,
-        402
-      ],
-      "meshCols": 12,
-      "meshRows": 15,
-      "src": "parts/twintail_R_cuff.png",
-      "bounds": {
-        "x": 189.5,
-        "y": 499,
-        "w": 44,
-        "h": 61
-      },
-      "visible": true,
-      "opacity": 1,
-      "physicsScale": 0.45
-    },
-    {
-      "id": "twintail_R_mid",
-      "name": "twintail_R_mid",
-      "nameZh": "右辫 · 中束",
-      "group": "hair",
-      "zIndex": 30,
-      "pivot": [
-        214,
-        402
-      ],
-      "meshCols": 12,
-      "meshRows": 15,
-      "src": "parts/twintail_R_mid.png",
-      "bounds": {
-        "x": 183.5,
-        "y": 549,
-        "w": 42,
-        "h": 61.5
-      },
-      "visible": true,
-      "opacity": 1,
-      "physicsScale": 0.45
-    },
-    {
-      "id": "twintail_R_low",
-      "name": "twintail_R_low",
-      "nameZh": "右辫 · 下束",
-      "group": "hair",
-      "zIndex": 31,
-      "pivot": [
-        214,
-        402
-      ],
-      "meshCols": 12,
-      "meshRows": 15,
-      "src": "parts/twintail_R_low.png",
-      "bounds": {
         "x": 177,
-        "y": 596.5,
-        "w": 42.5,
-        "h": 73.5
+        "y": 345.5,
+        "w": 95.5,
+        "h": 372.5
       },
       "visible": true,
       "opacity": 1,
-      "physicsScale": 0.45
-    },
-    {
-      "id": "twintail_R_tip",
-      "name": "twintail_R_tip",
-      "nameZh": "右辫 · 发梢",
-      "group": "hair",
-      "zIndex": 32,
-      "pivot": [
-        214,
-        402
-      ],
-      "meshCols": 12,
-      "meshRows": 15,
-      "src": "parts/twintail_R_tip.png",
-      "bounds": {
-        "x": 179.5,
-        "y": 648.5,
-        "w": 36,
-        "h": 69.5
-      },
-      "visible": true,
-      "opacity": 1,
-      "physicsScale": 0.45
+      "physicsScale": 0.4
     },
     {
       "id": "twintail_L",
       "name": "twintail_L",
-      "nameZh": "左辫 · 辫根",
+      "nameZh": "左辫 · 整束",
       "group": "hair",
-      "zIndex": 33,
+      "zIndex": 27,
       "pivot": [
         380,
         402
       ],
-      "meshCols": 12,
-      "meshRows": 15,
+      "meshCols": 14,
+      "meshRows": 48,
       "src": "parts/twintail_L.png",
       "bounds": {
         "x": 323,
         "y": 346.5,
         "w": 92.5,
-        "h": 97
+        "h": 371
       },
       "visible": true,
       "opacity": 1,
-      "physicsScale": 0.45
-    },
-    {
-      "id": "twintail_L_fold",
-      "name": "twintail_L_fold",
-      "nameZh": "左辫 · 肩前编结",
-      "group": "hair",
-      "zIndex": 34,
-      "pivot": [
-        380,
-        402
-      ],
-      "meshCols": 12,
-      "meshRows": 15,
-      "src": "parts/twintail_L_fold.png",
-      "bounds": {
-        "x": 338.5,
-        "y": 427.5,
-        "w": 66,
-        "h": 47
-      },
-      "visible": true,
-      "opacity": 1,
-      "physicsScale": 0.45
-    },
-    {
-      "id": "twintail_L_upper",
-      "name": "twintail_L_upper",
-      "nameZh": "左辫 · 上束",
-      "group": "hair",
-      "zIndex": 35,
-      "pivot": [
-        380,
-        402
-      ],
-      "meshCols": 12,
-      "meshRows": 15,
-      "src": "parts/twintail_L_upper.png",
-      "bounds": {
-        "x": 345.5,
-        "y": 465.5,
-        "w": 54,
-        "h": 49.5
-      },
-      "visible": true,
-      "opacity": 1,
-      "physicsScale": 0.45
-    },
-    {
-      "id": "twintail_L_cuff",
-      "name": "twintail_L_cuff",
-      "nameZh": "左辫 · 黑金束扣",
-      "group": "hair",
-      "zIndex": 36,
-      "pivot": [
-        380,
-        402
-      ],
-      "meshCols": 12,
-      "meshRows": 15,
-      "src": "parts/twintail_L_cuff.png",
-      "bounds": {
-        "x": 353.5,
-        "y": 499,
-        "w": 42.5,
-        "h": 61
-      },
-      "visible": true,
-      "opacity": 1,
-      "physicsScale": 0.45
-    },
-    {
-      "id": "twintail_L_mid",
-      "name": "twintail_L_mid",
-      "nameZh": "左辫 · 中束",
-      "group": "hair",
-      "zIndex": 37,
-      "pivot": [
-        380,
-        402
-      ],
-      "meshCols": 12,
-      "meshRows": 15,
-      "src": "parts/twintail_L_mid.png",
-      "bounds": {
-        "x": 361,
-        "y": 549,
-        "w": 41.5,
-        "h": 61.5
-      },
-      "visible": true,
-      "opacity": 1,
-      "physicsScale": 0.45
-    },
-    {
-      "id": "twintail_L_low",
-      "name": "twintail_L_low",
-      "nameZh": "左辫 · 下束",
-      "group": "hair",
-      "zIndex": 38,
-      "pivot": [
-        380,
-        402
-      ],
-      "meshCols": 12,
-      "meshRows": 15,
-      "src": "parts/twintail_L_low.png",
-      "bounds": {
-        "x": 365,
-        "y": 596.5,
-        "w": 42,
-        "h": 73.5
-      },
-      "visible": true,
-      "opacity": 1,
-      "physicsScale": 0.45
-    },
-    {
-      "id": "twintail_L_tip",
-      "name": "twintail_L_tip",
-      "nameZh": "左辫 · 发梢",
-      "group": "hair",
-      "zIndex": 39,
-      "pivot": [
-        380,
-        402
-      ],
-      "meshCols": 12,
-      "meshRows": 15,
-      "src": "parts/twintail_L_tip.png",
-      "bounds": {
-        "x": 364.5,
-        "y": 648.5,
-        "w": 41.5,
-        "h": 69
-      },
-      "visible": true,
-      "opacity": 1,
-      "physicsScale": 0.45
+      "physicsScale": 0.4
     },
     {
       "id": "face_base",
       "name": "face_base",
       "nameZh": "脸底 · 额头至下颌",
       "group": "head",
-      "zIndex": 40,
+      "zIndex": 28,
       "pivot": [
         297,
         329
@@ -1274,7 +998,7 @@
       "name": "nose",
       "nameZh": "鼻尖 · 柔光",
       "group": "face",
-      "zIndex": 41,
+      "zIndex": 29,
       "pivot": [
         297,
         351
@@ -1296,7 +1020,7 @@
       "name": "face_extra_R",
       "nameZh": "右颊 · 排线",
       "group": "face",
-      "zIndex": 42,
+      "zIndex": 30,
       "pivot": [
         243,
         360.5
@@ -1319,7 +1043,7 @@
       "name": "face_extra_L",
       "nameZh": "左颊 · 排线",
       "group": "face",
-      "zIndex": 43,
+      "zIndex": 31,
       "pivot": [
         351.5,
         360.5
@@ -1342,7 +1066,7 @@
       "name": "blush_R",
       "nameZh": "右颊 · 羞红",
       "group": "face",
-      "zIndex": 44,
+      "zIndex": 32,
       "pivot": [
         243,
         362.5
@@ -1365,7 +1089,7 @@
       "name": "blush_L",
       "nameZh": "左颊 · 羞红",
       "group": "face",
-      "zIndex": 45,
+      "zIndex": 33,
       "pivot": [
         351.5,
         362.5
@@ -1388,7 +1112,7 @@
       "name": "eye_R_sclera",
       "nameZh": "右眼白",
       "group": "face",
-      "zIndex": 46,
+      "zIndex": 34,
       "pivot": [
         247.5,
         329
@@ -1410,7 +1134,7 @@
       "name": "eye_L_sclera",
       "nameZh": "左眼白",
       "group": "face",
-      "zIndex": 47,
+      "zIndex": 35,
       "pivot": [
         346.5,
         329
@@ -1432,7 +1156,7 @@
       "name": "eye_R_iris",
       "nameZh": "右虹膜 · 完整圆盘",
       "group": "face",
-      "zIndex": 48,
+      "zIndex": 36,
       "pivot": [
         247.5,
         329
@@ -1455,7 +1179,7 @@
       "name": "eye_L_iris",
       "nameZh": "左虹膜 · 完整圆盘",
       "group": "face",
-      "zIndex": 49,
+      "zIndex": 37,
       "pivot": [
         346.5,
         329
@@ -1478,7 +1202,7 @@
       "name": "eye_R_pupil",
       "nameZh": "右瞳心",
       "group": "face",
-      "zIndex": 50,
+      "zIndex": 38,
       "pivot": [
         247.5,
         329
@@ -1501,7 +1225,7 @@
       "name": "eye_L_pupil",
       "nameZh": "左瞳心",
       "group": "face",
-      "zIndex": 51,
+      "zIndex": 39,
       "pivot": [
         346.5,
         329
@@ -1524,7 +1248,7 @@
       "name": "eye_R_highlight_main",
       "nameZh": "右主高光",
       "group": "face",
-      "zIndex": 52,
+      "zIndex": 40,
       "pivot": [
         247.5,
         329
@@ -1547,7 +1271,7 @@
       "name": "eye_L_highlight_main",
       "nameZh": "左主高光",
       "group": "face",
-      "zIndex": 53,
+      "zIndex": 41,
       "pivot": [
         346.5,
         329
@@ -1570,7 +1294,7 @@
       "name": "eye_R_highlight_sub",
       "nameZh": "右侧高光",
       "group": "face",
-      "zIndex": 54,
+      "zIndex": 42,
       "pivot": [
         247.5,
         329
@@ -1593,7 +1317,7 @@
       "name": "eye_L_highlight_sub",
       "nameZh": "左侧高光",
       "group": "face",
-      "zIndex": 55,
+      "zIndex": 43,
       "pivot": [
         346.5,
         329
@@ -1616,7 +1340,7 @@
       "name": "eye_R_starry",
       "nameZh": "右星芒",
       "group": "face",
-      "zIndex": 56,
+      "zIndex": 44,
       "pivot": [
         247.5,
         329
@@ -1639,7 +1363,7 @@
       "name": "eye_L_starry",
       "nameZh": "左星芒",
       "group": "face",
-      "zIndex": 57,
+      "zIndex": 45,
       "pivot": [
         346.5,
         329
@@ -1662,7 +1386,7 @@
       "name": "eye_R_lashes_lower",
       "nameZh": "右下睫线",
       "group": "face",
-      "zIndex": 58,
+      "zIndex": 46,
       "pivot": [
         247.5,
         329
@@ -1684,7 +1408,7 @@
       "name": "eye_L_lashes_lower",
       "nameZh": "左下睫线",
       "group": "face",
-      "zIndex": 59,
+      "zIndex": 47,
       "pivot": [
         346.5,
         329
@@ -1706,7 +1430,7 @@
       "name": "eye_R_lashes_upper",
       "nameZh": "右眼线与上睫",
       "group": "face",
-      "zIndex": 60,
+      "zIndex": 48,
       "pivot": [
         247.5,
         329
@@ -1729,7 +1453,7 @@
       "name": "eye_L_lashes_upper",
       "nameZh": "左眼线与上睫",
       "group": "face",
-      "zIndex": 61,
+      "zIndex": 49,
       "pivot": [
         346.5,
         329
@@ -1752,7 +1476,7 @@
       "name": "eye_R_crease",
       "nameZh": "右眼褶",
       "group": "face",
-      "zIndex": 62,
+      "zIndex": 50,
       "pivot": [
         247.5,
         329
@@ -1774,7 +1498,7 @@
       "name": "eye_L_crease",
       "nameZh": "左眼褶",
       "group": "face",
-      "zIndex": 63,
+      "zIndex": 51,
       "pivot": [
         346.5,
         329
@@ -1796,7 +1520,7 @@
       "name": "eye_R_closed",
       "nameZh": "右闭合眼线",
       "group": "face",
-      "zIndex": 64,
+      "zIndex": 52,
       "pivot": [
         247.5,
         329
@@ -1819,7 +1543,7 @@
       "name": "eye_L_closed",
       "nameZh": "左闭合眼线",
       "group": "face",
-      "zIndex": 65,
+      "zIndex": 53,
       "pivot": [
         346.5,
         329
@@ -1842,7 +1566,7 @@
       "name": "mouth_cavity",
       "nameZh": "口腔",
       "group": "face",
-      "zIndex": 66,
+      "zIndex": 54,
       "pivot": [
         297.5,
         385.5
@@ -1864,7 +1588,7 @@
       "name": "mouth_tongue",
       "nameZh": "舌尖",
       "group": "face",
-      "zIndex": 67,
+      "zIndex": 55,
       "pivot": [
         297.5,
         385.5
@@ -1887,7 +1611,7 @@
       "name": "mouth_teeth",
       "nameZh": "上齿",
       "group": "face",
-      "zIndex": 68,
+      "zIndex": 56,
       "pivot": [
         297.5,
         385.5
@@ -1910,7 +1634,7 @@
       "name": "mouth_lip_open",
       "nameZh": "开口唇线",
       "group": "face",
-      "zIndex": 69,
+      "zIndex": 57,
       "pivot": [
         297.5,
         385.5
@@ -1932,7 +1656,7 @@
       "name": "mouth_pout",
       "nameZh": "嘟嘴",
       "group": "face",
-      "zIndex": 70,
+      "zIndex": 58,
       "pivot": [
         297.5,
         385.5
@@ -1954,7 +1678,7 @@
       "name": "mouth_closed",
       "nameZh": "闭口微笑",
       "group": "face",
-      "zIndex": 71,
+      "zIndex": 59,
       "pivot": [
         297.5,
         385.5
@@ -1976,7 +1700,7 @@
       "name": "hair_side_R_outside",
       "nameZh": "右鬓 · 外翘发梢",
       "group": "hair",
-      "zIndex": 72,
+      "zIndex": 60,
       "pivot": [
         191,
         218.5
@@ -1999,7 +1723,7 @@
       "name": "hair_side_L_outside",
       "nameZh": "左鬓 · 外翘发梢",
       "group": "hair",
-      "zIndex": 73,
+      "zIndex": 61,
       "pivot": [
         403,
         218.5
@@ -2022,7 +1746,7 @@
       "name": "hair_side_R",
       "nameZh": "右鬓 · 外束",
       "group": "hair",
-      "zIndex": 74,
+      "zIndex": 62,
       "pivot": [
         191,
         218.5
@@ -2045,7 +1769,7 @@
       "name": "hair_side_L",
       "nameZh": "左鬓 · 外束",
       "group": "hair",
-      "zIndex": 75,
+      "zIndex": 63,
       "pivot": [
         403,
         218.5
@@ -2068,7 +1792,7 @@
       "name": "hair_side_R_inner",
       "nameZh": "右鬓 · 脸侧弧",
       "group": "hair",
-      "zIndex": 76,
+      "zIndex": 64,
       "pivot": [
         191,
         218.5
@@ -2091,7 +1815,7 @@
       "name": "hair_side_L_inner",
       "nameZh": "左鬓 · 脸侧弧",
       "group": "hair",
-      "zIndex": 77,
+      "zIndex": 65,
       "pivot": [
         403,
         218.5
@@ -2114,7 +1838,7 @@
       "name": "hair_bangs_R_outer",
       "nameZh": "右刘海 · 外帘",
       "group": "hair",
-      "zIndex": 78,
+      "zIndex": 66,
       "pivot": [
         297,
         133.5
@@ -2137,7 +1861,7 @@
       "name": "hair_bangs_L_outer",
       "nameZh": "左刘海 · 外帘",
       "group": "hair",
-      "zIndex": 79,
+      "zIndex": 67,
       "pivot": [
         297,
         133.5
@@ -2160,7 +1884,7 @@
       "name": "hair_bangs_R_side",
       "nameZh": "右刘海 · 眉梢",
       "group": "hair",
-      "zIndex": 80,
+      "zIndex": 68,
       "pivot": [
         297,
         133.5
@@ -2183,7 +1907,7 @@
       "name": "hair_bangs_L_side",
       "nameZh": "左刘海 · 眉梢",
       "group": "hair",
-      "zIndex": 81,
+      "zIndex": 69,
       "pivot": [
         297,
         133.5
@@ -2206,7 +1930,7 @@
       "name": "hair_bangs_R_wisp",
       "nameZh": "右刘海 · 眼前细丝",
       "group": "hair",
-      "zIndex": 82,
+      "zIndex": 70,
       "pivot": [
         297,
         133.5
@@ -2229,7 +1953,7 @@
       "name": "hair_bangs_L_wisp",
       "nameZh": "左刘海 · 眼前细丝",
       "group": "hair",
-      "zIndex": 83,
+      "zIndex": 71,
       "pivot": [
         297,
         133.5
@@ -2252,7 +1976,7 @@
       "name": "hair_bangs_R_inner",
       "nameZh": "右刘海 · 内帘",
       "group": "hair",
-      "zIndex": 84,
+      "zIndex": 72,
       "pivot": [
         297,
         133.5
@@ -2275,7 +1999,7 @@
       "name": "hair_bangs_L_inner",
       "nameZh": "左刘海 · 内帘",
       "group": "hair",
-      "zIndex": 85,
+      "zIndex": 73,
       "pivot": [
         297,
         133.5
@@ -2298,7 +2022,7 @@
       "name": "hair_bangs",
       "nameZh": "刘海 · 中央桃瓣",
       "group": "hair",
-      "zIndex": 86,
+      "zIndex": 74,
       "pivot": [
         297,
         133.5
@@ -2321,7 +2045,7 @@
       "name": "hair_bangs_arc",
       "nameZh": "刘海 · 顶层弧丝",
       "group": "hair",
-      "zIndex": 87,
+      "zIndex": 75,
       "pivot": [
         297,
         133.5
@@ -2344,7 +2068,7 @@
       "name": "headdress_band",
       "nameZh": "双线发箍",
       "group": "head",
-      "zIndex": 88,
+      "zIndex": 76,
       "pivot": [
         297,
         133.5
@@ -2366,7 +2090,7 @@
       "name": "ahoge",
       "nameZh": "呆毛 · 月牙",
       "group": "hair",
-      "zIndex": 89,
+      "zIndex": 77,
       "pivot": [
         301,
         141.5
@@ -2389,7 +2113,7 @@
       "name": "brow_R",
       "nameZh": "右眉",
       "group": "face",
-      "zIndex": 90,
+      "zIndex": 78,
       "pivot": [
         247.5,
         280.5
@@ -2411,7 +2135,7 @@
       "name": "brow_L",
       "nameZh": "左眉",
       "group": "face",
-      "zIndex": 91,
+      "zIndex": 79,
       "pivot": [
         346.5,
         280.5
@@ -2433,7 +2157,7 @@
       "name": "headdress_R_chain",
       "nameZh": "金叶 · 主链",
       "group": "head",
-      "zIndex": 92,
+      "zIndex": 80,
       "pivot": [
         161,
         236.5
@@ -2455,7 +2179,7 @@
       "name": "headdress_R_leaf_0",
       "nameZh": "垂叶 · 上",
       "group": "head",
-      "zIndex": 93,
+      "zIndex": 81,
       "pivot": [
         161,
         236.5
@@ -2477,7 +2201,7 @@
       "name": "headdress_R_leaf_1",
       "nameZh": "垂叶 · 中",
       "group": "head",
-      "zIndex": 94,
+      "zIndex": 82,
       "pivot": [
         161,
         236.5
@@ -2499,7 +2223,7 @@
       "name": "headdress_R_leaf_2",
       "nameZh": "垂叶 · 下",
       "group": "head",
-      "zIndex": 95,
+      "zIndex": 83,
       "pivot": [
         161,
         236.5
@@ -2521,7 +2245,7 @@
       "name": "headdress_R_silk_0_cap",
       "nameZh": "短穗银扣",
       "group": "head",
-      "zIndex": 96,
+      "zIndex": 84,
       "pivot": [
         128.5,
         338.5
@@ -2543,7 +2267,7 @@
       "name": "headdress_R_silk_0",
       "nameZh": "短穗穗丝",
       "group": "head",
-      "zIndex": 97,
+      "zIndex": 85,
       "pivot": [
         128.5,
         338.5
@@ -2565,7 +2289,7 @@
       "name": "headdress_R_silk_1_cap",
       "nameZh": "长穗银扣",
       "group": "head",
-      "zIndex": 98,
+      "zIndex": 86,
       "pivot": [
         146.5,
         349.5
@@ -2587,7 +2311,7 @@
       "name": "headdress_R_silk_1",
       "nameZh": "长穗穗丝",
       "group": "head",
-      "zIndex": 99,
+      "zIndex": 87,
       "pivot": [
         146.5,
         349.5
@@ -2609,7 +2333,7 @@
       "name": "headdress_R_gold_0",
       "nameZh": "花结 · 金环 1",
       "group": "head",
-      "zIndex": 100,
+      "zIndex": 88,
       "pivot": [
         161,
         236.5
@@ -2631,7 +2355,7 @@
       "name": "headdress_R_gold_1",
       "nameZh": "花结 · 金环 2",
       "group": "head",
-      "zIndex": 101,
+      "zIndex": 89,
       "pivot": [
         161,
         236.5
@@ -2653,7 +2377,7 @@
       "name": "headdress_R_gold_2",
       "nameZh": "花结 · 金环 3",
       "group": "head",
-      "zIndex": 102,
+      "zIndex": 90,
       "pivot": [
         161,
         236.5
@@ -2675,7 +2399,7 @@
       "name": "headdress_R_gold_3",
       "nameZh": "花结 · 金环 4",
       "group": "head",
-      "zIndex": 103,
+      "zIndex": 91,
       "pivot": [
         161,
         236.5
@@ -2697,7 +2421,7 @@
       "name": "headdress_R_petal_0",
       "nameZh": "金铃花 · 花瓣 1",
       "group": "head",
-      "zIndex": 104,
+      "zIndex": 92,
       "pivot": [
         161,
         236.5
@@ -2719,7 +2443,7 @@
       "name": "headdress_R_petal_1",
       "nameZh": "金铃花 · 花瓣 2",
       "group": "head",
-      "zIndex": 105,
+      "zIndex": 93,
       "pivot": [
         161,
         236.5
@@ -2741,7 +2465,7 @@
       "name": "headdress_R_petal_2",
       "nameZh": "金铃花 · 花瓣 3",
       "group": "head",
-      "zIndex": 106,
+      "zIndex": 94,
       "pivot": [
         161,
         236.5
@@ -2763,7 +2487,7 @@
       "name": "headdress_R_heart",
       "nameZh": "金铃花 · 花心",
       "group": "head",
-      "zIndex": 107,
+      "zIndex": 95,
       "pivot": [
         161,
         236.5
@@ -2785,7 +2509,7 @@
       "name": "headdress_L_petal_0",
       "nameZh": "白堇花 · 花瓣 1",
       "group": "head",
-      "zIndex": 108,
+      "zIndex": 96,
       "pivot": [
         426.5,
         250
@@ -2807,7 +2531,7 @@
       "name": "headdress_L_petal_1",
       "nameZh": "白堇花 · 花瓣 2",
       "group": "head",
-      "zIndex": 109,
+      "zIndex": 97,
       "pivot": [
         426.5,
         250
@@ -2829,7 +2553,7 @@
       "name": "headdress_L_petal_2",
       "nameZh": "白堇花 · 花瓣 3",
       "group": "head",
-      "zIndex": 110,
+      "zIndex": 98,
       "pivot": [
         426.5,
         250
@@ -2851,7 +2575,7 @@
       "name": "headdress_L_petal_3",
       "nameZh": "白堇花 · 花瓣 4",
       "group": "head",
-      "zIndex": 111,
+      "zIndex": 99,
       "pivot": [
         426.5,
         250
@@ -2873,7 +2597,7 @@
       "name": "headdress_L_petal_4",
       "nameZh": "白堇花 · 花瓣 5",
       "group": "head",
-      "zIndex": 112,
+      "zIndex": 100,
       "pivot": [
         426.5,
         250
@@ -2895,7 +2619,7 @@
       "name": "headdress_L_petal_5",
       "nameZh": "白堇花 · 花瓣 6",
       "group": "head",
-      "zIndex": 113,
+      "zIndex": 101,
       "pivot": [
         426.5,
         250
@@ -2917,7 +2641,7 @@
       "name": "headdress_L_heart",
       "nameZh": "白堇花 · 花心",
       "group": "head",
-      "zIndex": 114,
+      "zIndex": 102,
       "pivot": [
         426.5,
         250
