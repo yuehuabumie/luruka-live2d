@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "modelName": "璐璐卡",
-  "version": "3.0.4",
+  "version": "3.0.5",
   "headPivot": [
     297,
     409
@@ -715,13 +715,13 @@
         580
       ],
       "meshCols": 26,
-      "meshRows": 30,
+      "meshRows": 33,
       "src": "parts/body_lining.png",
       "bounds": {
         "x": 171.5,
         "y": 439.5,
         "w": 243.5,
-        "h": 248.5
+        "h": 274
       },
       "visible": true,
       "opacity": 1
@@ -807,9 +807,9 @@
       "meshRows": 26,
       "src": "parts/body_robe.png",
       "bounds": {
-        "x": 168,
+        "x": 166.5,
         "y": 432,
-        "w": 246.5,
+        "w": 249.5,
         "h": 206
       },
       "visible": true,
@@ -965,7 +965,7 @@
         "x": 323,
         "y": 346.5,
         "w": 92.5,
-        "h": 371
+        "h": 371.5
       },
       "visible": true,
       "opacity": 1,
@@ -1706,13 +1706,13 @@
         218.5
       ],
       "meshCols": 6,
-      "meshRows": 18,
+      "meshRows": 16,
       "src": "parts/hair_side_R_outside.png",
       "bounds": {
-        "x": 153.5,
-        "y": 279.5,
-        "w": 39.5,
-        "h": 147
+        "x": 159.5,
+        "y": 291,
+        "w": 33.5,
+        "h": 135.5
       },
       "visible": true,
       "opacity": 1,
@@ -2515,13 +2515,13 @@
         250
       ],
       "meshCols": 6,
-      "meshRows": 9,
+      "meshRows": 8,
       "src": "parts/headdress_L_petal_0.png",
       "bounds": {
         "x": 419,
-        "y": 183.5,
-        "w": 32,
-        "h": 70.5
+        "y": 188.5,
+        "w": 25,
+        "h": 63
       },
       "visible": true,
       "opacity": 1
@@ -2537,13 +2537,13 @@
         250
       ],
       "meshCols": 6,
-      "meshRows": 7,
+      "meshRows": 6,
       "src": "parts/headdress_L_petal_1.png",
       "bounds": {
-        "x": 423.5,
-        "y": 218,
-        "w": 44,
-        "h": 52.5
+        "x": 425,
+        "y": 228,
+        "w": 41,
+        "h": 39
       },
       "visible": true,
       "opacity": 1
