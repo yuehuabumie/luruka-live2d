@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "modelName": "璐璐卡",
-  "version": "3.0.3",
+  "version": "3.0.4",
   "headPivot": [
     297,
     409
@@ -1890,13 +1890,13 @@
         133.5
       ],
       "meshCols": 10,
-      "meshRows": 22,
+      "meshRows": 21,
       "src": "parts/hair_bangs_R_side.png",
       "bounds": {
-        "x": 218.5,
+        "x": 219,
         "y": 136.5,
-        "w": 78.5,
-        "h": 179
+        "w": 78,
+        "h": 175.5
       },
       "visible": true,
       "opacity": 1,
@@ -1913,13 +1913,13 @@
         133.5
       ],
       "meshCols": 10,
-      "meshRows": 22,
+      "meshRows": 21,
       "src": "parts/hair_bangs_L_side.png",
       "bounds": {
         "x": 297,
         "y": 136.5,
-        "w": 78.5,
-        "h": 179
+        "w": 78,
+        "h": 175.5
       },
       "visible": true,
       "opacity": 1,
