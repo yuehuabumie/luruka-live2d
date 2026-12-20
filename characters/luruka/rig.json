@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "modelName": "璐璐卡",
-  "version": "3.0.6",
+  "version": "3.0.7",
   "headPivot": [
     297,
     409
@@ -652,7 +652,7 @@
         "x": 338,
         "y": 431,
         "w": 246,
-        "h": 275
+        "h": 268.5
       },
       "visible": true,
       "opacity": 1,
@@ -2320,9 +2320,9 @@
       "meshRows": 7,
       "src": "parts/headdress_R_silk_1.png",
       "bounds": {
-        "x": 131.5,
+        "x": 134.5,
         "y": 353.5,
-        "w": 29,
+        "w": 26,
         "h": 56.5
       },
       "visible": true,
