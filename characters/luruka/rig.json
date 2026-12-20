@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "modelName": "璐璐卡",
-  "version": "3.0.7",
+  "version": "3.0.8",
   "headPivot": [
     297,
     409
@@ -652,7 +652,7 @@
         "x": 338,
         "y": 431,
         "w": 246,
-        "h": 268.5
+        "h": 260
       },
       "visible": true,
       "opacity": 1,
