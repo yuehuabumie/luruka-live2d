@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "modelName": "璐璐卡",
-  "version": "3.0.1",
+  "version": "3.0.2",
   "headPivot": [
     297,
     409
@@ -1851,10 +1851,10 @@
       "meshRows": 6,
       "src": "parts/mouth_cavity.png",
       "bounds": {
-        "x": 282,
-        "y": 380,
-        "w": 31,
-        "h": 16.5
+        "x": 285.5,
+        "y": 382,
+        "w": 24,
+        "h": 13
       },
       "visible": true,
       "opacity": 1
@@ -1873,10 +1873,10 @@
       "meshRows": 6,
       "src": "parts/mouth_tongue.png",
       "bounds": {
-        "x": 285,
-        "y": 387.5,
-        "w": 25,
-        "h": 14
+        "x": 287,
+        "y": 382.5,
+        "w": 21,
+        "h": 16.5
       },
       "visible": true,
       "opacity": 1,
@@ -1896,10 +1896,10 @@
       "meshRows": 6,
       "src": "parts/mouth_teeth.png",
       "bounds": {
-        "x": 282,
-        "y": 379,
-        "w": 31.5,
-        "h": 9.5
+        "x": 289,
+        "y": 381,
+        "w": 17,
+        "h": 7
       },
       "visible": true,
       "opacity": 1,
@@ -1919,10 +1919,10 @@
       "meshRows": 6,
       "src": "parts/mouth_lip_open.png",
       "bounds": {
-        "x": 281.5,
-        "y": 379.5,
-        "w": 32,
-        "h": 17
+        "x": 285.5,
+        "y": 381.5,
+        "w": 24,
+        "h": 14
       },
       "visible": true,
       "opacity": 1
@@ -1942,9 +1942,9 @@
       "src": "parts/mouth_pout.png",
       "bounds": {
         "x": 291,
-        "y": 381,
+        "y": 379.5,
         "w": 13,
-        "h": 10
+        "h": 12.5
       },
       "visible": true,
       "opacity": 1
