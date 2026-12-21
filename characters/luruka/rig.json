@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "modelName": "璐璐卡",
-  "version": "3.0.10",
+  "version": "3.0.11",
   "headPivot": [
     297,
     409
@@ -668,14 +668,14 @@
         195.5,
         494.5
       ],
-      "meshCols": 12,
-      "meshRows": 25,
+      "meshCols": 16,
+      "meshRows": 28,
       "src": "parts/arm_R.png",
       "bounds": {
-        "x": 78.5,
-        "y": 471,
-        "w": 132,
-        "h": 242.5
+        "x": 76,
+        "y": 475,
+        "w": 162.5,
+        "h": 238.5
       },
       "visible": true,
       "opacity": 1,
@@ -691,14 +691,14 @@
         397.5,
         494.5
       ],
-      "meshCols": 12,
-      "meshRows": 25,
+      "meshCols": 16,
+      "meshRows": 28,
       "src": "parts/arm_L.png",
       "bounds": {
-        "x": 380,
-        "y": 471.5,
-        "w": 130,
-        "h": 242
+        "x": 355.5,
+        "y": 475.5,
+        "w": 155.5,
+        "h": 238
       },
       "visible": true,
       "opacity": 1,
@@ -715,13 +715,13 @@
         580
       ],
       "meshCols": 26,
-      "meshRows": 33,
+      "meshRows": 31,
       "src": "parts/body_lining.png",
       "bounds": {
-        "x": 171.5,
-        "y": 439.5,
-        "w": 243.5,
-        "h": 274
+        "x": 178.5,
+        "y": 457.5,
+        "w": 233,
+        "h": 256
       },
       "visible": true,
       "opacity": 1
@@ -803,14 +803,14 @@
         295.5,
         626
       ],
-      "meshCols": 18,
-      "meshRows": 26,
+      "meshCols": 22,
+      "meshRows": 32,
       "src": "parts/body_robe.png",
       "bounds": {
-        "x": 166.5,
-        "y": 432,
-        "w": 249.5,
-        "h": 206
+        "x": 170.5,
+        "y": 432.5,
+        "w": 249,
+        "h": 225.5
       },
       "visible": true,
       "opacity": 1
@@ -825,14 +825,14 @@
         296,
         486
       ],
-      "meshCols": 15,
+      "meshCols": 13,
       "meshRows": 10,
       "src": "parts/body_lapel.png",
       "bounds": {
-        "x": 232.5,
+        "x": 243,
         "y": 432.5,
-        "w": 124,
-        "h": 79.5
+        "w": 106.5,
+        "h": 82.5
       },
       "visible": true,
       "opacity": 1
@@ -847,14 +847,14 @@
         297,
         500
       ],
-      "meshCols": 14,
-      "meshRows": 22,
+      "meshCols": 16,
+      "meshRows": 24,
       "src": "parts/body_border.png",
       "bounds": {
-        "x": 227.5,
-        "y": 460,
-        "w": 117.5,
-        "h": 179
+        "x": 220,
+        "y": 438,
+        "w": 128.5,
+        "h": 202
       },
       "visible": true,
       "opacity": 1
@@ -869,14 +869,14 @@
         295.5,
         670
       ],
-      "meshCols": 24,
-      "meshRows": 8,
+      "meshCols": 26,
+      "meshRows": 7,
       "src": "parts/body_obi.png",
       "bounds": {
-        "x": 192.5,
-        "y": 647.5,
-        "w": 203,
-        "h": 66
+        "x": 183,
+        "y": 654,
+        "w": 222.5,
+        "h": 59.5
       },
       "visible": true,
       "opacity": 1
@@ -891,14 +891,14 @@
         293.5,
         649
       ],
-      "meshCols": 13,
+      "meshCols": 14,
       "meshRows": 6,
       "src": "parts/body_sash_R.png",
       "bounds": {
-        "x": 192,
+        "x": 185,
         "y": 633,
-        "w": 106,
-        "h": 32
+        "w": 116,
+        "h": 35
       },
       "visible": true,
       "opacity": 1
@@ -913,14 +913,14 @@
         293.5,
         649
       ],
-      "meshCols": 17,
+      "meshCols": 18,
       "meshRows": 6,
       "src": "parts/body_sash_L.png",
       "bounds": {
-        "x": 258.5,
-        "y": 635,
-        "w": 137.5,
-        "h": 32
+        "x": 254,
+        "y": 633.5,
+        "w": 148.5,
+        "h": 35.5
       },
       "visible": true,
       "opacity": 1
