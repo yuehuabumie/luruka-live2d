@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "modelName": "璐璐卡",
-  "version": "3.0.8",
+  "version": "3.0.9",
   "headPivot": [
     297,
     409
@@ -2542,8 +2542,8 @@
       "bounds": {
         "x": 425,
         "y": 228,
-        "w": 41,
-        "h": 39
+        "w": 42,
+        "h": 41.5
       },
       "visible": true,
       "opacity": 1
@@ -2559,13 +2559,13 @@
         250
       ],
       "meshCols": 6,
-      "meshRows": 7,
+      "meshRows": 8,
       "src": "parts/headdress_L_petal_2.png",
       "bounds": {
         "x": 420.5,
         "y": 246.5,
-        "w": 32,
-        "h": 58
+        "w": 33,
+        "h": 61.5
       },
       "visible": true,
       "opacity": 1
@@ -2586,8 +2586,8 @@
       "bounds": {
         "x": 400.5,
         "y": 251,
-        "w": 28.5,
-        "h": 46
+        "w": 29.5,
+        "h": 48.5
       },
       "visible": true,
       "opacity": 1
@@ -2608,8 +2608,8 @@
       "bounds": {
         "x": 383,
         "y": 215,
-        "w": 41.5,
-        "h": 42.5
+        "w": 42.5,
+        "h": 45
       },
       "visible": true,
       "opacity": 1
@@ -2630,8 +2630,8 @@
       "bounds": {
         "x": 408,
         "y": 183,
-        "w": 32.5,
-        "h": 69
+        "w": 33.5,
+        "h": 71.5
       },
       "visible": true,
       "opacity": 1
