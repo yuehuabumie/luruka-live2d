@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "modelName": "璐璐卡",
-  "version": "3.0.9",
+  "version": "3.0.10",
   "headPivot": [
     297,
     409
@@ -736,14 +736,14 @@
         297,
         442
       ],
-      "meshCols": 10,
-      "meshRows": 10,
+      "meshCols": 7,
+      "meshRows": 7,
       "src": "parts/body_throat.png",
       "bounds": {
-        "x": 256,
-        "y": 413.5,
-        "w": 78.5,
-        "h": 85
+        "x": 270.5,
+        "y": 430.5,
+        "w": 53,
+        "h": 58
       },
       "visible": true,
       "opacity": 1
