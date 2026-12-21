@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "modelName": "璐璐卡",
-  "version": "3.0.11",
+  "version": "3.0.12",
   "headPivot": [
     297,
     409
@@ -762,10 +762,10 @@
       "meshRows": 36,
       "src": "parts/body_inner.png",
       "bounds": {
-        "x": 266.5,
+        "x": 267,
         "y": 375.5,
-        "w": 61.5,
-        "h": 107
+        "w": 60.5,
+        "h": 116
       },
       "visible": true,
       "opacity": 1
@@ -808,9 +808,9 @@
       "src": "parts/body_robe.png",
       "bounds": {
         "x": 170.5,
-        "y": 432.5,
+        "y": 431.5,
         "w": 249,
-        "h": 225.5
+        "h": 226.5
       },
       "visible": true,
       "opacity": 1
@@ -830,9 +830,9 @@
       "src": "parts/body_lapel.png",
       "bounds": {
         "x": 243,
-        "y": 432.5,
+        "y": 431.5,
         "w": 106.5,
-        "h": 82.5
+        "h": 83.5
       },
       "visible": true,
       "opacity": 1
@@ -1706,13 +1706,13 @@
         218.5
       ],
       "meshCols": 6,
-      "meshRows": 16,
+      "meshRows": 18,
       "src": "parts/hair_side_R_outside.png",
       "bounds": {
-        "x": 159.5,
-        "y": 291,
-        "w": 33.5,
-        "h": 135.5
+        "x": 155,
+        "y": 276,
+        "w": 39.5,
+        "h": 150.5
       },
       "visible": true,
       "opacity": 1,
@@ -1728,14 +1728,14 @@
         403,
         218.5
       ],
-      "meshCols": 7,
-      "meshRows": 16,
+      "meshCols": 8,
+      "meshRows": 18,
       "src": "parts/hair_side_L_outside.png",
       "bounds": {
-        "x": 406.5,
-        "y": 296,
-        "w": 53,
-        "h": 131.5
+        "x": 398.5,
+        "y": 277.5,
+        "w": 63,
+        "h": 149.5
       },
       "visible": true,
       "opacity": 1,
